@@ -747,12 +747,12 @@
              * CSS grid container.
              */
             wrapper.innerHTML = `
-                                <div class="grid-container">
-                                    <div class="grid-wrapper">
-                                        <div id="grid"></div>
+                                    <div class="grid-container">
+                                        <div class="grid-wrapper">
+                                            <div id="grid"></div>
+                                        </div>
                                     </div>
-                                </div>
-                            `;
+                                `;
 
 
             injectOldGridStyles();
@@ -793,241 +793,241 @@
 
             style.textContent = `
 
-                            .collapse-icon {
-                display: inline-block;
-                width: 14px;
-                margin-right: 5px;
-                font-size: 11px;
-                transition: transform 0.2s ease;
+                                .collapse-icon {
+                    display: inline-block;
+                    width: 14px;
+                    margin-right: 5px;
+                    font-size: 11px;
+                    transition: transform 0.2s ease;
 }
 
 .collapse-icon.collapsed {
-                transform: rotate(-90deg);
+                    transform: rotate(-90deg);
 }
 
-                                .grid-wrapper {
-                                    position: relative;
-                                    display: inline-block;
-                                }
+                                    .grid-wrapper {
+                                        position: relative;
+                                        display: inline-block;
+                                    }
 
-                                #grid {
-                                    display: grid;
-                                    grid-auto-rows: minmax(26px, auto);
-                                    min-width: max-content;
-                                    position: relative;
-                                }
+                                    #grid {
+                                        display: grid;
+                                        grid-auto-rows: minmax(26px, auto);
+                                        min-width: max-content;
+                                        position: relative;
+                                    }
 
-                                .grid-corner {
-                                    position: sticky;
-                                    top: 0;
-                                    left: 0;
-                                    width: 150px;
-                                    height: 26px;
-                                    background: #1d1d1d;
-                                    border: 1px solid #444;
-                                    z-index: 20;
-                                    box-sizing: border-box;
-                                }
+                                    .grid-corner {
+                                        position: sticky;
+                                        top: 0;
+                                        left: 0;
+                                        width: 150px;
+                                        height: 26px;
+                                        background: #1d1d1d;
+                                        border: 1px solid #444;
+                                        z-index: 20;
+                                        box-sizing: border-box;
+                                    }
 
-                                .header {
-                                    position: sticky;
-                                    top: 0;
-                                    background: #1d1d1d;
-                                    border: 1px solid #444;
-                                    text-align: center;
-                                    font-size: 12px;
-                                    z-index: 5;
-                                    box-sizing: border-box;
-                                }
+                                    .header {
+                                        position: sticky;
+                                        top: 0;
+                                        background: #1d1d1d;
+                                        border: 1px solid #444;
+                                        text-align: center;
+                                        font-size: 12px;
+                                        z-index: 5;
+                                        box-sizing: border-box;
+                                    }
 
-                                .header.group {
-                                    font-weight: bold;
-                                    cursor: pointer;
-                                    background: #1d1d1d;
-                                    border-bottom: 1px solid #555;
-                                    height: 26px;
-                                    line-height: 26px;
-                                }
+                                    .header.group {
+                                        font-weight: bold;
+                                        cursor: pointer;
+                                        background: #1d1d1d;
+                                        border-bottom: 1px solid #555;
+                                        height: 26px;
+                                        line-height: 26px;
+                                    }
 
-                                .header.rotate {
-                                    writing-mode: sideways-lr;
-                                    white-space: nowrap;
-                                    font-size: 12px;
-                                    padding: 4px 2px;
-                                    min-height: 150px;
-                                    line-height: normal;
-                                    display: flex;
-                                    justify-content: center;
-                                    align-items: center;
-                                    box-sizing: border-box;
-                                }
+                                    .header.rotate {
+                                        writing-mode: sideways-lr;
+                                        white-space: nowrap;
+                                        font-size: 12px;
+                                        padding: 4px 2px;
+                                        min-height: 150px;
+                                        line-height: normal;
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                        box-sizing: border-box;
+                                    }
 
-                                .header.device-header {
-                                    background: #171616;
-                                    color: #fff;
-                                }
+                                    .header.device-header {
+                                        background: #171616;
+                                        color: #fff;
+                                    }
 
-                                .header.high {
-                                    background: #770000 !important;
-                                    color: #fff !important;
-                                }
+                                    .header.high {
+                                        background: #770000 !important;
+                                        color: #fff !important;
+                                    }
 
-                                .header.low {
-                                    color: #eee !important;
-                                }
+                                    .header.low {
+                                        color: #eee !important;
+                                    }
 
-                                .rowheader {
-                                    position: sticky;
-                                    left: 0;
-                                    background: #171616;
-                                    border: 1px solid #444;
-                                    padding: 6px;
-                                    font-size: 12px;
-                                    display: flex;
-                                    align-items: center;
-                                    line-height: normal;
-                                    min-height: 26px;
-                                    box-sizing: border-box;
-                                    z-index: 4;
-                                }
+                                    .rowheader {
+                                        position: sticky;
+                                        left: 0;
+                                        background: #171616;
+                                        border: 1px solid #444;
+                                        padding: 6px;
+                                        font-size: 12px;
+                                        display: flex;
+                                        align-items: center;
+                                        line-height: normal;
+                                        min-height: 26px;
+                                        box-sizing: border-box;
+                                        z-index: 4;
+                                    }
 
-                                .rowheader.group {
-                                    font-weight: bold;
-                                    cursor: pointer;
-                                    height: auto;
-                                }
+                                    .rowheader.group {
+                                        font-weight: bold;
+                                        cursor: pointer;
+                                        height: auto;
+                                    }
 
-                                .cell {
-                                    border: 1px solid #333;
-                                    cursor: pointer;
-                                    box-sizing: border-box;
-                                    display: flex;
-                                    justify-content: center;
-                                    align-items: center;
-                                    min-width: 26px;
-                                    min-height: 26px;
-                                }
+                                    .cell {
+                                        border: 1px solid #333;
+                                        cursor: pointer;
+                                        box-sizing: border-box;
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                        min-width: 26px;
+                                        min-height: 26px;
+                                    }
 
-                                .cell:hover {
-                                    border-color: #777;
-                                    box-shadow: inset 0 0 0 1px #777;
-                                }
+                                    .cell:hover {
+                                        border-color: #777;
+                                        box-shadow: inset 0 0 0 1px #777;
+                                    }
 
-                                .mapped {
-                                    background: #ff9900;
-                                }
+                                    .mapped {
+                                        background: #ff9900;
+                                    }
 
-                                .high {
-                                    background: #770000;
-                                }
+                                    .high {
+                                        background: #770000;
+                                    }
 
-                                .low {
-                                    background: #232323;
-                                }
+                                    .low {
+                                        background: #232323;
+                                    }
 
-                                .header.group,
-                                .rowheader.group {
-                                    background: #1d1d1d;
-                                }
+                                    .header.group,
+                                    .rowheader.group {
+                                        background: #1d1d1d;
+                                    }
 
-                                .group-fill {
-                                    background: #171616;
-                                    border-bottom: 1px solid #555;
-                                }
+                                    .group-fill {
+                                        background: #171616;
+                                        border-bottom: 1px solid #555;
+                                    }
 
-                                .group-fill-vert {
-                                    background: #171616;
-                                    border-right: 1px solid #555;
-                                }
+                                    .group-fill-vert {
+                                        background: #171616;
+                                        border-right: 1px solid #555;
+                                    }
 
-                                .device-online {
-                                    background: #0a7d12 !important;
-                                    color: #fff !important;
-                                }
+                                    .device-online {
+                                        background: #0a7d12 !important;
+                                        color: #fff !important;
+                                    }
 
-                                .fa-toggle-icon {
-                                    display: inline-block;
-                                    transition: transform 0.2s ease;
-                                    margin-top: 4px;
-                                    margin-right: 5px;
-                                }
+                                    .fa-toggle-icon {
+                                        display: inline-block;
+                                        transition: transform 0.2s ease;
+                                        margin-top: 4px;
+                                        margin-right: 5px;
+                                    }
 
-                                .fa-toggle-icon.collapsed {
-                                    transform: rotate(-90deg);
-                                }
+                                    .fa-toggle-icon.collapsed {
+                                        transform: rotate(-90deg);
+                                    }
 
-                                .fa-toggle-icon3 {
-                                    display: inline-block;
-                                    transition: transform 0.2s ease;
-                                    margin-right: 5px;
-                                }
+                                    .fa-toggle-icon3 {
+                                        display: inline-block;
+                                        transition: transform 0.2s ease;
+                                        margin-right: 5px;
+                                    }
 
-                                .fa-toggle-icon3.collapsed {
-                                    transform: rotate(-90deg);
-                                }
+                                    .fa-toggle-icon3.collapsed {
+                                        transform: rotate(-90deg);
+                                    }
 
-                                .input-device-name {
-                                    font-weight: bold;
-                                    margin-bottom: 2px;
-                                }
+                                    .input-device-name {
+                                        font-weight: bold;
+                                        margin-bottom: 2px;
+                                    }
 
-                                .input-device-nickname {
-                                    font-size: 10px;
-                                    opacity: 0.75;
-                                    margin-bottom: 4px;
-                                }
+                                    .input-device-nickname {
+                                        font-size: 10px;
+                                        opacity: 0.75;
+                                        margin-bottom: 4px;
+                                    }
 
-                                .input-port,
-                                .output-port {
-                                    font-size: 10px;
-                                    opacity: 0.75;
-                                }
+                                    .input-port,
+                                    .output-port {
+                                        font-size: 10px;
+                                        opacity: 0.75;
+                                    }
 
-                                .input-name,
-                                .output-name {
-                                    font-weight: bold;
-                                }
+                                    .input-name,
+                                    .output-name {
+                                        font-weight: bold;
+                                    }
 
-                                .input-nickname,
-                                .output-nickname {
-                                    font-size: 10px;
-                                    opacity: 0.75;
-                                }
+                                    .input-nickname,
+                                    .output-nickname {
+                                        font-size: 10px;
+                                        opacity: 0.75;
+                                    }
 
-                                .output-device-name {
-                                    font-weight: bold;
-                                }
+                                    .output-device-name {
+                                        font-weight: bold;
+                                    }
 
-                                .output-device-nickname {
-                                    font-size: 10px;
-                                    opacity: 0.75;
-                                }
+                                    .output-device-nickname {
+                                        font-size: 10px;
+                                        opacity: 0.75;
+                                    }
 
-                                .route-dot {
-                                    width: 7px;
-                                    height: 7px;
-                                    border-radius: 50%;
-                                    background: transparent;
-                                    pointer-events: none;
-                                }
+                                    .route-dot {
+                                        width: 7px;
+                                        height: 7px;
+                                        border-radius: 50%;
+                                        background: transparent;
+                                        pointer-events: none;
+                                    }
 
-                                .mapped .route-dot {
-                                    background: rgba(0,0,0,0.20);
-                                }
+                                    .mapped .route-dot {
+                                        background: rgba(0,0,0,0.20);
+                                    }
 
-                                .same-device {
-                                    background-color: rgba(255,255,255,0.025);
-                                }
+                                    .same-device {
+                                        background-color: rgba(255,255,255,0.025);
+                                    }
 
-                                .same-device.mapped {
-                                    background: #ff9900;
-                                }
+                                    .same-device.mapped {
+                                        background: #ff9900;
+                                    }
 
-                                .same-device.high {
-                                    background: #770000;
-                                }
+                                    .same-device.high {
+                                        background: #770000;
+                                    }
 
-                            `;
+                                `;
 
 
             document.head.appendChild(style);
@@ -1269,16 +1269,16 @@
 
 
                 deviceHeader.innerHTML = `
-                                    <i class="
-                                        fa-solid
-                                        fa-chevron-down
-                                        fa-toggle-icon
-                                        ${collapsed ? "collapsed" : ""}
-                                    "></i>
-                                    ${escapeHtml(
+                                        <i class="
+                                            fa-solid
+                                            fa-chevron-down
+                                            fa-toggle-icon
+                                            ${collapsed ? "collapsed" : ""}
+                                        "></i>
+                                        ${escapeHtml(
                     getDeviceName(device)
                 )}
-                                `;
+                                    `;
 
 
                 deviceHeader.style.gridColumnStart =
@@ -1393,15 +1393,15 @@
                          * Input name.
                          */
                         header.innerHTML = `
-                                          <div class="input-name">
-                ${escapeHtml(input.name ?? "")}
+                                              <div class="input-name">
+                    ${escapeHtml(input.name ?? "")}
 </div>
 
 
 
 
-                                            </div>
-                                        `;
+                                                </div>
+                                            `;
 
 
                         header.style.gridColumnStart =
@@ -1612,23 +1612,23 @@
                  * updateDeviceOnlineState().
                  */
                 deviceRow.innerHTML = `
-                                    <i class="
-                                        fa-solid
-                                        fa-chevron-down
-                                        fa-toggle-icon3
-                                        ${collapsed ? "collapsed" : ""}
-                                    "></i>
+                                        <i class="
+                                            fa-solid
+                                            fa-chevron-down
+                                            fa-toggle-icon3
+                                            ${collapsed ? "collapsed" : ""}
+                                        "></i>
 
-                                    <div>
-                                        <div class="output-device-name">
-                                            ${escapeHtml(
+                                        <div>
+                                            <div class="output-device-name">
+                                                ${escapeHtml(
                     getDeviceName(device)
                 )}
+                                            </div>
+
+
                                         </div>
-
-
-                                    </div>
-                                `;
+                                    `;
 
 
                 deviceRow.style.gridColumnStart =
@@ -1743,22 +1743,22 @@
 
 
                         rowHeader.innerHTML = `
-                                            <div>
-                                                <div class="output-name">
+                                                <div>
+                                                    <div class="output-name">
 
 
-                                                </div>
+                                                    </div>
 
 
 
-                                                <div class="output-name">
-                ${escapeHtml(output.name ?? "")}
+                                                    <div class="output-name">
+                    ${escapeHtml(output.name ?? "")}
 </div>
 
 
+                                                    </div>
                                                 </div>
-                                            </div>
-                                        `;
+                                            `;
 
 
                         rowHeader.style.gridColumnStart =
@@ -2462,6 +2462,33 @@
          * ============================================================
          */
 
+        /*
+         * Update only route cells whose mapped state changed.
+         * The matrix structure and existing cell elements stay in place.
+         */
+        function updateRouteCellMappings() {
+
+            document
+                .querySelectorAll(
+                    ".cell[data-source-device][data-source-input]"
+                )
+                .forEach(cell => {
+
+                    const mapped = hasRoute(
+                        cell.dataset.sourceDevice,
+                        cell.dataset.sourceInput,
+                        cell.dataset.destinationDevice,
+                        cell.dataset.destinationOutput
+                    );
+
+                    // Avoid touching cells whose route state is unchanged.
+                    if (cell.classList.contains("mapped") !== mapped) {
+                        cell.classList.toggle("mapped", mapped);
+                    }
+                });
+        }
+
+
         async function refreshRoutes() {
 
             /*
@@ -2514,9 +2541,10 @@
                         : [];
 
 
-                renderMatrix();
+                // Keep the existing matrix and update only changed route cells.
+                updateRouteCellMappings();
 
-
+                // Active/inactive coloring is updated separately.
                 updateStatusDisplay();
 
             }
@@ -2721,11 +2749,11 @@
 
             body.innerHTML = `
 
-                                <div class="io-table">
+                                    <div class="io-table">
 
-                                    <h3>Inputs</h3>
+                                        <h3>Inputs</h3>
 
-                                    ${Array.isArray(device.inputs) &&
+                                        ${Array.isArray(device.inputs) &&
                     device.inputs.length
 
                     ?
@@ -2733,31 +2761,31 @@
                     device.inputs
                         .map(input => `
 
-                                                    <div class="form-grid">
+                                                        <div class="form-grid">
 
-                                                        <div>
-                                                            CH ${escapeHtml(
+                                                            <div>
+                                                                CH ${escapeHtml(
                             input.port
                         )}
-                                                        </div>
+                                                            </div>
 
-                                                        <div>
-                                                            ${escapeHtml(
+                                                            <div>
+                                                                ${escapeHtml(
                             input.name ??
                             ""
                         )}
-                                                        </div>
+                                                            </div>
 
-                                                        <div>
-                                                            ${escapeHtml(
+                                                            <div>
+                                                                ${escapeHtml(
                             input.nickname ??
                             ""
                         )}
+                                                            </div>
+
                                                         </div>
 
-                                                    </div>
-
-                                                `)
+                                                    `)
                         .join("")
 
                     :
@@ -2765,14 +2793,14 @@
                     "<div>No inputs</div>"
                 }
 
-                                </div>
+                                    </div>
 
 
-                                <div class="io-table">
+                                    <div class="io-table">
 
-                                    <h3>Outputs</h3>
+                                        <h3>Outputs</h3>
 
-                                    ${Array.isArray(device.outputs) &&
+                                        ${Array.isArray(device.outputs) &&
                     device.outputs.length
 
                     ?
@@ -2780,31 +2808,31 @@
                     device.outputs
                         .map(output => `
 
-                                                    <div class="form-grid">
+                                                        <div class="form-grid">
 
-                                                        <div>
-                                                            CH ${escapeHtml(
+                                                            <div>
+                                                                CH ${escapeHtml(
                             output.port
                         )}
-                                                        </div>
+                                                            </div>
 
-                                                        <div>
-                                                            ${escapeHtml(
+                                                            <div>
+                                                                ${escapeHtml(
                             output.name ??
                             ""
                         )}
-                                                        </div>
+                                                            </div>
 
-                                                        <div>
-                                                            ${escapeHtml(
+                                                            <div>
+                                                                ${escapeHtml(
                             output.nickname ??
                             ""
                         )}
+                                                            </div>
+
                                                         </div>
 
-                                                    </div>
-
-                                                `)
+                                                    `)
                         .join("")
 
                     :
@@ -2812,8 +2840,8 @@
                     "<div>No outputs</div>"
                 }
 
-                                </div>
-                            `;
+                                    </div>
+                                `;
 
 
             overlay.classList.add(

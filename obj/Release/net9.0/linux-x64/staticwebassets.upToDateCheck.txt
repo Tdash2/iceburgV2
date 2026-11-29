@@ -21,6 +21,7 @@ C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\dashboard.html
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\admin\routerpanels.html
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\admin\users.html
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\hyperdeck.html
+C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\manifest.json
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\favacon.ico
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\login.html
 C:\Users\tj\Desktop\Github Repos\IceburgV2\wwwroot\panle.html
@@ -56,6 +57,7 @@ wwwroot\IceburgTestGenerator.html
 wwwroot\index.html
 wwwroot\login.html
 wwwroot\magewell-decoder.html
+wwwroot\manifest.json
 wwwroot\og9905.html
 wwwroot\panle.html
 wwwroot\routertally.html

@@ -1,6 +1,6 @@
 {
   "PrimaryServer": true,
-  "SecondaryServerIP": "10.244.0.222",
+  "SecondaryServerIP": "10.244.0.79",
   "SecondaryServerUser": "admin",
   "SecondaryServerPass": "admin"
 }

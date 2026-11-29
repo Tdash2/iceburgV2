@@ -48,8 +48,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>hh93k8a58h</Fingerprint>
-      <Integrity>OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=</Integrity>
+      <Fingerprint>1u5wakxm8e</Fingerprint>
+      <Integrity>iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\routerpanels.html'))</OriginalItemSpec>
@@ -318,8 +318,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>epcjyt2khd</Fingerprint>
-      <Integrity>7iLWEnp3grKGOATo+p6J8HlEmsVwsfdmg8A5ggWZilw=</Integrity>
+      <Fingerprint>f8li64mj7j</Fingerprint>
+      <Integrity>AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\header.js'))</OriginalItemSpec>
@@ -408,8 +408,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>8yl0ib60ev</Fingerprint>
-      <Integrity>IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=</Integrity>
+      <Fingerprint>kz3so7xwrh</Fingerprint>
+      <Integrity>0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.html'))</OriginalItemSpec>
@@ -431,6 +431,24 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\magewell-decoder.html'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\manifest.json'))">
+      <SourceType>Package</SourceType>
+      <SourceId>IceburgV2</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/IceburgV2</BasePath>
+      <RelativePath>manifest.json</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>5ipweew5fc</Fingerprint>
+      <Integrity>47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\manifest.json'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\og9905.html'))">
       <SourceType>Package</SourceType>
@@ -462,8 +480,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>ki88azg11a</Fingerprint>
-      <Integrity>5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=</Integrity>
+      <Fingerprint>svnurnk7w1</Fingerprint>
+      <Integrity>aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\panle.html'))</OriginalItemSpec>
@@ -534,8 +552,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>sq6zdlqtni</Fingerprint>
-      <Integrity>5I0556iGXZ4qbjeVHRLPXjnv+zsRDZgQLENdRgKHM1s=</Integrity>
+      <Fingerprint>9p934qcr7q</Fingerprint>
+      <Integrity>3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\tallygrid.html'))</OriginalItemSpec>
@@ -570,8 +588,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>772w90hriz</Fingerprint>
-      <Integrity>I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI=</Integrity>
+      <Fingerprint>86o7yr7jcw</Fingerprint>
+      <Integrity>IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\upload8x8\firmware.bin'))</OriginalItemSpec>
@@ -588,8 +606,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>6utv3rmado</Fingerprint>
-      <Integrity>MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=</Integrity>
+      <Fingerprint>n2h6e4lkj6</Fingerprint>
+      <Integrity>70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\upload8x8\index.html'))</OriginalItemSpec>
@@ -606,8 +624,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>px1tfg7h0a</Fingerprint>
-      <Integrity>8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI=</Integrity>
+      <Fingerprint>zxacmndkak</Fingerprint>
+      <Integrity>mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploadross\firmware.bin'))</OriginalItemSpec>
@@ -624,8 +642,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>r02ndpx42s</Fingerprint>
-      <Integrity>BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=</Integrity>
+      <Fingerprint>4lwgbownlr</Fingerprint>
+      <Integrity>+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploadross\index.html'))</OriginalItemSpec>

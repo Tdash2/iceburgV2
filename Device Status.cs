@@ -15,10 +15,18 @@ using Iceburg.Conversion.Iceburg.Testgen;
 using Iceburg.Router.BMD;
 using System.Text.RegularExpressions;
 using Iceburg.Mixer.Zowietek;
+using Iceburg.Conversion.Biamp.Tesira;
 
 namespace Iceburg.Devices.Status;
 public class DeviceStatus
 {
+    private readonly ITesiraClientFactory _factory;
+
+    public DeviceStatus(ITesiraClientFactory factory)
+    {
+        _factory = factory;
+    }
+
     public async Task<string> Getstatus(string id)
     {
         Device? device = Database.Database.GetDevice(id);
@@ -439,6 +447,25 @@ public class DeviceStatus
 
 
         }
+        if (device.Type == "15")
+        {
+           
+
+            var client = await _factory.GetAsync(id);
+            var result = await client.GetAsync("SESSION", "aliases");
+
+            if (result.Ok)
+            {
+                return "connected";
+
+            }
+            else
+            {
+                return "error";
+            }
+
+        }
+
         else
         {
             return "error";

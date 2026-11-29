@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,6 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Router Panel | Iceburg</title>
     <script src="header.js"></script>
+
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+        <title>My App</title>
+
+        <!-- Web app manifest -->
+        <link rel="manifest" href="/manifest.json">
+
+        <!-- iPhone app settings -->
+        <meta name="apple-mobile-web-app-capable"
+              content="yes">
+
+        <meta name="apple-mobile-web-app-title"
+              content="My App">
+
+        <!-- Keep native status bar visible -->
+        <meta name="apple-mobile-web-app-status-bar-style"
+              content="black-translucent">
+
+        <!-- Home Screen icon -->
+        <link rel="apple-touch-icon"
+              href="/icons/apple-touch-icon.png">
+
+        <!-- Browser theme -->
+        <meta name="theme-color" content="#ffffff">
+    </head>
 
     <style>
         * {
@@ -16,7 +47,7 @@
             background: #232323;
             color: #232323;
             font: 14px Arial, sans-serif;
-            overflow:clip;
+            overflow: clip;
         }
 
         .header {
@@ -54,9 +85,7 @@
             }
 
         .workspace {
-            
             overflow: clip;
-            
             display: flex;
             justify-content: center;
             align-items: center;
@@ -103,6 +132,83 @@
                 outline: 3px solid #65d6a2;
             }
 
+            .panel-button.biamp-meter,
+            .panel-button.biamp-fader,
+            .panel-button.biamp-button {
+                flex-direction: column;
+                justify-content: center;
+                
+                padding: 2px 6px;
+                border-color: #fff;
+                background: #1d2b36;
+            }
+
+            .panel-button.biamp-button {
+                background: #254d6b;
+            }
+
+                .panel-button.biamp-button.active {
+                    background: #6b1717 !important;
+                    border-color: #6b1717;
+                }
+
+            .panel-button.biamp-offline {
+                border-color: #d66b72 !important;
+            }
+
+        .biamp-kind {
+            font-size: 10px;
+            letter-spacing: .08em;
+        
+            text-transform: uppercase;
+            color: #fff;
+        }
+
+        .biamp-reading {
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .biamp-meter-track {
+            position: relative;
+            width: 100%;
+            flex: 1;
+            min-height: 50px;
+            border-radius: 8px;
+            background: #101820;
+            overflow: hidden;
+            border: 1px solid #42515e;
+        }
+
+        .biamp-meter-fill {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 0%;
+            background: #42b983;
+            transition: height .15s linear;
+        }
+
+        .biamp-state {
+            font-size: 11px;
+            color:#fff;
+        }
+
+        .biamp-live-fader {
+            width: 100%;
+            min-height: 70px;
+            flex: 1;
+            writing-mode: vertical-lr;
+            direction: rtl;
+            accent-color: #399cff;
+            cursor: pointer;
+            padding: 0;
+            touch-action: none;
+            align-self: center;
+        }
+
         .loading {
             padding: 50px;
             text-align: center;
@@ -119,13 +225,11 @@
 
 <body>
 
-
-
-
-
     <main class="workspace">
         <div id="loading" class="loading">Loading router panel...</div>
-        <div id="canvasStage" class="canvas-stage" style="display:none"><div id="canvas" class="canvas"></div></div>
+        <div id="canvasStage" class="canvas-stage" style="display:none">
+            <div id="canvas" class="canvas"></div>
+        </div>
     </main>
 
     <script>
@@ -133,22 +237,30 @@
 
         let data = null;
         let activePanel = null;
+        let faderSendTimers = {};
 
         let devices = [];
+        let biampDevices = [];
+        let biampValues = {};
+        let biampPolling = false;
+
         let activeDestinationRouter = null;
         let activeDestinationOutput = null;
 
         let liveRoutes = {};
         let labelCache = {};
-        let polling = false; 
+        let polling = false;
 
         let routePollTimer = null;
+
+        // Controls currently being edited by the user.
+        let editingControls = new Set();
 
         const panelId =
             new URLSearchParams(location.search).get("id");
 
         function status(message) {
-
+            console.log(message);
         }
 
         function deviceId(d) {
@@ -157,7 +269,6 @@
 
         function deviceName(id) {
             const d = devices.find(x => deviceId(x) === String(id));
-
             return d?.Name || d?.name || id || "Unknown router";
         }
 
@@ -176,7 +287,6 @@
 
         async function readJsonResponse(r) {
             const t = await r.text();
-
             try {
                 return JSON.parse(t);
             } catch {
@@ -195,7 +305,6 @@
 
             canvas.style.width = `${p.width}px`;
             canvas.style.height = `${p.height}px`;
-
             canvas.style.transform = `scale(${scale})`;
             canvas.style.transformOrigin = "top left";
 
@@ -205,19 +314,23 @@
 
         function showPanel(nextPanelId) {
             const next = data?.panels?.find(p => p.id === nextPanelId);
+
             if (!next) {
                 status("The destination panel could not be found.");
                 return;
             }
+
             activePanel = next;
             activeDestinationRouter = null;
             activeDestinationOutput = null;
             liveRoutes = {};
+            editingControls.clear();
+
             const url = new URL(location.href);
             url.searchParams.set("id", next.id);
             history.replaceState({}, "", url);
+
             render();
-            // Router metadata and live state are deliberately loaded after the panel is visible.
             void loadNames();
             void pollRouterRoutes();
         }
@@ -225,18 +338,24 @@
         async function loadPanel() {
             try {
                 if (!panelId) throw Error("No panel ID supplied.");
-                const r = await fetch("/api/routerpanels/", { cache: "no-store" });
+
+                const r = await fetch("/api/routerpanels/", {
+                    cache: "no-store"
+                });
+
                 if (!r.ok) throw Error(`HTTP ${r.status}`);
+
                 data = await r.json();
                 activePanel = data.panels?.find(p => p.id === panelId);
+
                 if (!activePanel) throw Error("Router panel not found.");
 
                 $("loading").style.display = "none";
                 $("canvasStage").style.display = "block";
+
                 render();
                 applyPanelScale();
 
-                // Do not block first paint on slow device/name endpoints.
                 void (async () => {
                     await loadDevices();
                     await loadNames();
@@ -245,8 +364,10 @@
                 })();
 
                 window.addEventListener("resize", applyPanelScale);
+
                 status("Panel loaded");
                 pollLoop();
+
             } catch (e) {
                 $("loading").textContent = e.message;
                 status("Unable to load panel");
@@ -267,6 +388,503 @@
             return `${type === "input" ? "Input" : "Output"} ${index}`;
         }
 
+        function isBiampDevice(d) {
+            const type = String(
+                d?.Type ?? d?.type ?? d?.DeviceType ?? d?.deviceType ?? ""
+            ).trim().toLowerCase();
+
+            return type === "15" ||
+                type === "biamp" ||
+                type === "biamp tesira" ||
+                type === "tesira";
+        }
+
+        function isBiampElement(b) {
+            return !!b && [
+                "biamp-meter",
+                "biamp-fader",
+                "biamp-button"
+            ].includes(b.kind);
+        }
+
+        function formatBiampNumber(value) {
+            const number = Number(value);
+            return Number.isFinite(number)
+                ? number.toFixed(1)
+                : String(value ?? "");
+        }
+
+        function formatBiampReading(value, unit = "") {
+            const formatted = formatBiampNumber(value);
+            return unit ? `${formatted} ${unit}` : formatted;
+        }
+
+        function parseTesiraValue(response) {
+            if (response === null || response === undefined) return null;
+
+            const text = String(response).trim();
+
+            const match = text.match(
+                /["']?value["']?\s*:\s*(true|false|null|-?\d+(?:\.\d+)?)/i
+            );
+
+            if (match) {
+                const raw = match[1].toLowerCase();
+
+                if (raw === "true") return true;
+                if (raw === "false") return false;
+                if (raw === "null") return null;
+
+                return Number(raw);
+            }
+
+            if (/^(?:\+OK\s*)?true$/i.test(text)) return true;
+            if (/^(?:\+OK\s*)?false$/i.test(text)) return false;
+
+            const numeric = text.replace(/^\+OK\s*/i, "").trim();
+
+            return /^-?\d+(?:\.\d+)?$/.test(numeric)
+                ? Number(numeric)
+                : null;
+        }
+
+        async function biampGetValue(b) {
+            if (!b.deviceId || !b.instance || !b.attribute) return null;
+
+            const query = new URLSearchParams({
+                instance: b.instance,
+                attribute: b.attribute
+            });
+
+            if (b.channel !== null && b.channel !== undefined && b.channel !== "") {
+                query.set("channel", b.channel);
+            }
+
+            const r = await fetch(
+                `/api/biamp/${encodeURIComponent(b.deviceId)}/value?${query}`,
+                { cache: "no-store" }
+            );
+
+            const result = await readJsonResponse(r);
+
+            if (!r.ok || result.success === false || result.ok === false) {
+                throw Error(result.error || `HTTP ${r.status}`);
+            }
+
+            if (typeof result.value === "boolean") return result.value;
+
+            if (typeof result.value === "number" && Number.isFinite(result.value)) {
+                return result.value;
+            }
+
+            const parsed = parseTesiraValue(result.response);
+
+            if (parsed !== null) return parsed;
+
+            throw Error(result.error || "Tesira returned no usable value.");
+        }
+
+        async function biampSetValue(b, value) {
+            const r = await fetch(
+                `/api/biamp/${encodeURIComponent(b.deviceId)}/set`,
+                {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        instance: b.instance,
+                        attribute: b.attribute,
+                        value: String(value),
+                        channel: b.channel === "" ? null : b.channel
+                    })
+                }
+            );
+
+            const result = await readJsonResponse(r);
+
+            if (!r.ok || result.success === false || result.ok === false) {
+                throw Error(result.error || `HTTP ${r.status}`);
+            }
+
+            return result;
+        }
+
+        async function biampToggle(b) {
+            const r = await fetch(
+                `/api/biamp/${encodeURIComponent(b.deviceId)}/toggle`,
+                {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        instance: b.instance,
+                        attribute: b.attribute,
+                        channel: b.channel === "" ? null : b.channel
+                    })
+                }
+            );
+
+            const result = await readJsonResponse(r);
+
+            if (!r.ok || result.success === false || result.ok === false) {
+                throw Error(result.error || `HTTP ${r.status}`);
+            }
+
+            return result;
+        }
+
+        function updateBiampValue(b, value) {
+            if (typeof value === "boolean") {
+                biampValues[b.id] = {
+                    value,
+                    display: value ? "ON" : "OFF",
+                    error: null
+                };
+
+            } else if (typeof value === "number" && Number.isFinite(value)) {
+                const min = Number(b.min ?? -100);
+                const max = Number(b.max ?? 12);
+
+                const percent = max > min
+                    ? Math.max(0, Math.min(
+                        100,
+                        ((value - min) / (max - min)) * 100
+                    ))
+                    : 0;
+
+                biampValues[b.id] = {
+                    value,
+                    percent,
+                    display: formatBiampReading(value, b.unit || ""),
+                    error: null
+                };
+
+            } else {
+                biampValues[b.id] = {
+                    value: null,
+                    display: "WAITING",
+                    error: "No valid value received"
+                };
+            }
+        }
+
+        function renderBiampElement(el, b) {
+            el.classList.add(b.kind);
+
+            const label = document.createElement("div");
+            label.className = "biamp-kind";
+            label.textContent = b.label || "";
+            el.append(label);
+
+            if (b.kind === "biamp-meter") {
+                const track = document.createElement("div");
+                track.className = "biamp-meter-track";
+
+                const fill = document.createElement("div");
+                fill.className = "biamp-meter-fill";
+                fill.dataset.role = "meter-fill";
+                fill.style.height = `${biampValues[b.id]?.percent ?? 0}%`;
+
+                track.append(fill);
+
+                const reading = document.createElement("div");
+                reading.className = "biamp-reading";
+                reading.dataset.role = "reading";
+                reading.textContent = biampValues[b.id]?.display ?? "—";
+
+                el.append(track, reading);
+
+            } else if (b.kind === "biamp-fader") {
+                const reading = document.createElement("div");
+                reading.className = "biamp-reading";
+                reading.dataset.role = "reading";
+
+                reading.textContent = biampValues[b.id]?.display ??
+                    formatBiampReading(b.min ?? -100, b.unit || "");
+
+                const slider = document.createElement("input");
+                slider.type = "range";
+                slider.className = "biamp-live-fader";
+
+                slider.min = b.min ?? -100;
+                slider.max = b.max ?? 12;
+                slider.step = b.step ?? 0.5;
+                slider.value = biampValues[b.id]?.value ?? b.min ?? -100;
+
+                slider.addEventListener("pointerdown", e => {
+                    e.stopPropagation();
+                    slider.dataset.dragging = "true";
+                    editingControls.add(b.id);
+                });
+
+                slider.addEventListener("pointerup", e => {
+                    e.stopPropagation();
+                });
+
+                slider.addEventListener("pointercancel", () => {
+                    slider.dataset.dragging = "false";
+                    editingControls.delete(b.id);
+                });
+
+                slider.addEventListener("blur", () => {
+                    // Do not unlock while a save request is still running.
+                    if (slider.dataset.saving !== "true") {
+                        slider.dataset.dragging = "false";
+                        editingControls.delete(b.id);
+                    }
+                });
+
+                let faderSendTimer = null;
+                let latestFaderValue = null;
+                let sendingFader = false;
+
+                async function sendFaderValue() {
+                    if (sendingFader || latestFaderValue === null) return;
+
+                    sendingFader = true;
+
+                    const value = latestFaderValue;
+                    latestFaderValue = null;
+
+                    try {
+                        await biampSetValue(b, value);
+
+                        biampValues[b.id] = {
+                            value,
+                            display: formatBiampReading(value, b.unit || ""),
+                            error: null
+                        };
+
+                    } catch (err) {
+                        status(`Fader update failed: ${err.message}`);
+                    } finally {
+                        sendingFader = false;
+
+                        // If the fader moved while the previous request was running,
+                        // immediately send its latest value.
+                        if (latestFaderValue !== null) {
+                            void sendFaderValue();
+                        }
+                    }
+                }
+
+                slider.addEventListener("input", () => {
+
+                    const value = Number(slider.value);
+
+                    // Update the display immediately.
+                    reading.textContent = formatBiampReading(
+                        value,
+                        b.unit || ""
+                    );
+
+                    // Remember the latest requested value.
+                    latestFaderValue = value;
+
+                    // Send at most once every 50ms.
+                    if (!faderSendTimer) {
+                        faderSendTimer = setTimeout(() => {
+                            faderSendTimer = null;
+                            void sendFaderValue();
+                        }, 50);
+                    }
+                });
+
+                slider.addEventListener("change", () => {
+
+                    // Make sure the final value is sent when the user releases the fader.
+                    if (faderSendTimer) {
+                        clearTimeout(faderSendTimer);
+                        faderSendTimer = null;
+                    }
+
+                    latestFaderValue = Number(slider.value);
+
+                    void sendFaderValue();
+                });
+
+                slider.addEventListener("change", async e => {
+                    e.stopPropagation();
+
+                    const value = Number(slider.value);
+                    slider.dataset.saving = "true";
+
+                    try {
+                        await biampSetValue(b, value);
+
+                        biampValues[b.id] = {
+                            value,
+                            display: formatBiampReading(value, b.unit || ""),
+                            error: null
+                        };
+
+                        reading.textContent = biampValues[b.id].display;
+
+                    } catch (err) {
+                        status(`Fader update failed: ${err.message}`);
+
+                    } finally {
+                        slider.dataset.saving = "false";
+                        slider.dataset.dragging = "false";
+                        editingControls.delete(b.id);
+                    }
+                });
+
+                el.append(reading, slider);
+
+            } else {
+                const state = document.createElement("div");
+                state.className = "biamp-state";
+                state.dataset.role = "dsp-status";
+
+                const current = biampValues[b.id];
+
+                state.textContent = current?.error
+                    ? "OFFLINE"
+                    : current?.value === true
+                        ? "ON"
+                        : current?.value === false
+                            ? "OFF"
+                            : "WAITING";
+
+                el.classList.toggle("active", current?.value === true);
+                el.classList.toggle("biamp-offline", !!current?.error);
+
+                el.append(state);
+            }
+        }
+
+        async function executeBiampElement(b) {
+            if (!b.deviceId || !b.instance || !b.attribute) {
+                status("Configure the Tesira device, block instance, and attribute first.");
+                return;
+            }
+
+            try {
+                if (b.kind !== "biamp-button") return;
+
+                if (b.buttonAction === "set") {
+                    const next = biampValues[b.id]?.value === true
+                        ? b.offValue
+                        : b.onValue;
+
+                    await biampSetValue(b, next);
+                } else {
+                    await biampToggle(b);
+                }
+
+                const actual = await biampGetValue(b);
+
+                if (typeof actual !== "boolean") {
+                    throw Error("Tesira command was sent, but Boolean state could not be verified.");
+                }
+
+                updateBiampValue(b, actual);
+                refreshBiampElementUI(b);
+
+                status(`${b.label}: DSP status ${actual ? "ON" : "OFF"}.`);
+
+            } catch (e) {
+                biampValues[b.id] = {
+                    ...(biampValues[b.id] || {}),
+                    error: e.message
+                };
+
+                refreshBiampElementUI(b);
+                status(`Biamp command failed: ${e.message}`);
+            }
+        }
+
+        function refreshBiampElementUI(b) {
+            const el = [...$("canvas").querySelectorAll("[data-id]")]
+                .find(item => item.dataset.id === String(b.id));
+
+            if (!el) return;
+
+            const current = biampValues[b.id];
+
+            const state = el.querySelector('[data-role="dsp-status"]');
+
+            if (state) {
+                el.classList.toggle("active", current?.value === true);
+                el.classList.toggle("biamp-offline", !!current?.error);
+
+                state.textContent = current?.error
+                    ? "OFFLINE"
+                    : current?.value === true
+                        ? "ON"
+                        : current?.value === false
+                            ? "OFF"
+                            : "WAITING";
+            }
+
+            const reading = el.querySelector('[data-role="reading"]');
+
+            // Never overwrite a reading while its fader is being edited.
+            const isEditing = editingControls.has(b.id);
+
+            if (reading && current?.display && !isEditing) {
+                reading.textContent = current.display;
+            }
+
+            const fill = el.querySelector(".biamp-meter-fill");
+
+            if (fill && current?.percent !== undefined) {
+                fill.style.height = `${current.percent}%`;
+            }
+
+            const slider = el.querySelector(".biamp-live-fader");
+
+            if (
+                slider &&
+                !isEditing &&
+                slider.dataset.dragging !== "true" &&
+                slider.dataset.saving !== "true" &&
+                document.activeElement !== slider &&
+                current?.value !== null &&
+                current?.value !== undefined
+            ) {
+                slider.value = current.value;
+            }
+        }
+
+        async function pollBiampValues() {
+            if (biampPolling || !activePanel) return;
+
+            const items = (activePanel.buttons || []).filter(
+                b => isBiampElement(b) && b.deviceId && b.instance && b.attribute
+            );
+
+            if (!items.length) return;
+
+            biampPolling = true;
+
+            try {
+                await Promise.all(items.map(async b => {
+                    try {
+                        const value = await biampGetValue(b);
+
+                        // Ignore a polling response if the user is editing this control.
+                        if (!editingControls.has(b.id)) {
+                            updateBiampValue(b, value);
+                        }
+
+                    } catch (e) {
+                        if (!editingControls.has(b.id)) {
+                            biampValues[b.id] = {
+                                ...(biampValues[b.id] || {}),
+                                value: null,
+                                error: "Offline: " + e.message
+                            };
+                        }
+                    }
+                }));
+
+                items.forEach(refreshBiampElementUI);
+
+            } finally {
+                biampPolling = false;
+            }
+        }
+
         async function loadDevices() {
             try {
                 const r = await fetch("/api/device/getdevices/", {
@@ -276,10 +894,17 @@
                 if (!r.ok) throw Error("Device list unavailable");
 
                 const payload = await r.json();
-
-                devices = Array.isArray(payload)
+                const list = Array.isArray(payload)
                     ? payload
                     : payload.devices || [];
+
+                biampDevices = list.filter(
+                    d => d && deviceId(d) && isBiampDevice(d)
+                );
+
+                devices = list.filter(
+                    d => d && deviceId(d) && !isBiampDevice(d)
+                );
 
             } catch {
                 devices = [];
@@ -289,11 +914,19 @@
         function usedRouterIds() {
             const ids = new Set();
 
-            activePanel.buttons.forEach(b => {
-                if (b.deviceId) ids.add(String(b.deviceId));
+            const routerIds = new Set(
+                devices.map(d => String(deviceId(d))).filter(Boolean)
+            );
 
-                (b.routes || []).forEach(r => {
-                    if (r.deviceId) ids.add(String(r.deviceId));
+            (activePanel.buttons || []).forEach(b => {
+                if (b.deviceId && routerIds.has(String(b.deviceId))) {
+                    ids.add(String(b.deviceId));
+                }
+
+                (Array.isArray(b.routes) ? b.routes : []).forEach(route => {
+                    if (route.deviceId && routerIds.has(String(route.deviceId))) {
+                        ids.add(String(route.deviceId));
+                    }
                 });
             });
 
@@ -303,19 +936,12 @@
         function getLiveRouteText(deviceId, output) {
             const routerRoutes = liveRoutes[deviceId];
 
-            if (routerRoutes === undefined) {
-                return "Checking router�";
-            }
-
-            if (routerRoutes === null) {
-                return "Router offline";
-            }
+            if (routerRoutes === undefined) return "Checking router...";
+            if (routerRoutes === null) return "Router offline";
 
             const input = routerRoutes[Number(output)];
 
-            if (input === undefined || input === null) {
-                return "Unrouted";
-            }
+            if (input === undefined || input === null) return "Unrouted";
 
             const inputLabels = labelCache[deviceId]?.input_labels || {};
             const inputName = inputLabels[input] ?? inputLabels[String(input)];
@@ -325,49 +951,81 @@
                 : `Current: Input ${input}`;
         }
 
-
-
-
-        async function pollLoop() {
-            await pollRouterRoutes();
-            routePollTimer = setTimeout(pollLoop, 2000);
-        }
-
-        function render() {
-            const canvas = $("canvas");
-
-            if (!canvas) {
-                console.error("Canvas element not found");
-                return;
-            }
-
-            if (!activePanel) {
-                console.error("No active panel");
-                return;
-            }
-
-            if (!Array.isArray(activePanel.buttons)) {
-                console.error("Panel buttons is not an array:", activePanel);
-                return;
-            }
-
-            console.log("Rendering buttons:", activePanel.buttons);
-
-            canvas.innerHTML = "";
-            applyPanelScale();
+        // Update existing elements rather than destroying and recreating the panel.
+        function updateRouterIndicators() {
+            if (!activePanel) return;
 
             activePanel.buttons.forEach(b => {
+                const el = [...$("canvas").querySelectorAll("[data-id]")]
+                    .find(item => item.dataset.id === String(b.id));
 
-                const el = document.createElement("div");
+                if (!el) return;
 
-                el.className = "panel-button";
-                el.dataset.id = b.id;
+                if (isBiampElement(b)) {
+                    refreshBiampElementUI(b);
+                    return;
+                }
+
+                if (b.type === "source") {
+                    const disabled =
+                        activeDestinationRouter &&
+                        String(b.deviceId) !== String(activeDestinationRouter);
+
+                    el.classList.toggle("disabled", !!disabled);
+
+                    const current =
+                        liveRoutes[b.deviceId]?.[activeDestinationOutput];
+
+                    el.classList.toggle(
+                        "current-source",
+                        String(b.deviceId) === String(activeDestinationRouter) &&
+                        activeDestinationOutput !== null &&
+                        Number(current) === Number(b.input)
+                    );
+                }
+
                 el.classList.toggle(
                     "current-destination",
                     b.type === "destination" &&
                     String(b.deviceId) === String(activeDestinationRouter) &&
                     Number(b.output) === Number(activeDestinationOutput)
                 );
+            });
+        }
+
+        async function pollLoop() {
+            await Promise.all([
+                pollRouterRoutes(),
+                pollBiampValues()
+            ]);
+
+            // Poll once per second instead of continuously.
+            routePollTimer = setTimeout(pollLoop, 10);
+        }
+
+        function render() {
+            const canvas = $("canvas");
+
+            if (!canvas || !activePanel) return;
+
+            if (!Array.isArray(activePanel.buttons)) return;
+
+            canvas.innerHTML = "";
+            applyPanelScale();
+
+            activePanel.buttons.forEach(b => {
+                const el = document.createElement("div");
+
+                el.className = "panel-button";
+                el.dataset.id = b.id;
+
+                el.classList.toggle(
+                    "current-destination",
+                    b.type === "destination" &&
+                    String(b.deviceId) === String(activeDestinationRouter) &&
+                    Number(b.output) === Number(activeDestinationOutput)
+                );
+
                 Object.assign(el.style, {
                     left: Number(b.x || 0) + "px",
                     top: Number(b.y || 0) + "px",
@@ -377,7 +1035,11 @@
                     color: b.textColor || "#ffffff"
                 });
 
-                el.textContent = b.label || "Button";
+                if (isBiampElement(b)) {
+                    renderBiampElement(el, b);
+                } else {
+                    el.textContent = b.label || "Button";
+                }
 
                 const disabled =
                     b.type === "source" &&
@@ -401,27 +1063,21 @@
                 }
 
                 el.addEventListener("click", () => {
-                    if (!disabled) {
+                    if (disabled) return;
+
+                    if (b.kind === "biamp-button") {
+                        executeBiampElement(b);
+                    } else if (!isBiampElement(b)) {
                         executePanelButton(b, el);
                     }
                 });
 
                 canvas.appendChild(el);
             });
-
-            console.log(
-                "Buttons actually rendered:",
-                canvas.children.length
-            );
-
         }
 
         function updateRouterBanner() {
-            if (!activeDestinationRouter) {
-
-
-                return;
-            }
+            if (!activeDestinationRouter) return;
 
             const state = liveRoutes[activeDestinationRouter];
 
@@ -432,22 +1088,33 @@
                         ? "OFFLINE"
                         : "Connected";
 
-            $("routerBanner").innerHTML =
+            const banner = $("routerBanner");
+
+            if (!banner) return;
+
+            banner.innerHTML =
                 `Active destination router: ${escapeHtml(deviceName(activeDestinationRouter))}` +
-                `<small>${connection} � Output ${escapeHtml(activeDestinationOutput)}</small>`;
+                `<small>${connection} - Output ${escapeHtml(activeDestinationOutput)}</small>`;
         }
 
         async function executePanelButton(b, el) {
             const type = b.type || "route";
 
-            if (type === "navigation" || type === "navigation".toLowerCase()) {
+            if (type === "navigation") {
                 const targetId = String(b.targetPanelId || b.panelId || "");
+
                 if (!targetId) {
                     status("This navigation button has no destination panel configured.");
                     return;
                 }
+
                 showPanel(targetId);
-                status("Opened panel: " + (data.panels.find(p => p.id === targetId)?.name || targetId));
+
+                status(
+                    "Opened panel: " +
+                    (data.panels.find(p => p.id === targetId)?.name || targetId)
+                );
+
                 return;
             }
 
@@ -470,10 +1137,7 @@
             }
 
             if (type === "source") {
-                if (
-                    !activeDestinationRouter ||
-                    activeDestinationOutput === null
-                ) {
+                if (!activeDestinationRouter || activeDestinationOutput === null) {
                     status("Select a destination first.");
                     return;
                 }
@@ -483,15 +1147,12 @@
                     return;
                 }
 
-
-
                 try {
                     await executeSingleRoute(
                         b.deviceId,
                         Number(b.input),
                         activeDestinationOutput
                     );
-
                 } catch (e) {
                     status("Route failed: " + e.message);
                 }
@@ -505,8 +1166,6 @@
                 status("No routes configured.");
                 return;
             }
-
-            
 
             try {
                 el.style.opacity = ".5";
@@ -571,7 +1230,6 @@
                         );
 
                         const j = await readJsonResponse(r);
-
                         labelCache[id] = j.error ? {} : j;
 
                     } catch (e) {
@@ -614,14 +1272,14 @@
                     liveRoutes[id] = routes;
                 });
 
-                render();
+                // Important: update indicators only. Never rebuild the panel here.
+                updateRouterIndicators();
 
             } finally {
                 polling = false;
             }
         }
 
-       
         loadPanel();
     </script>
 

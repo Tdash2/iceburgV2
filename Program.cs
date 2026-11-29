@@ -33,9 +33,9 @@ using Iceburg.Mixer.Zowietek;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Xml.Linq;
 using System.Text;
+using Iceburg.Conversion.Biamp.Tesira;
 bool debug = false;
 bool debuglogin = false;
-
 var routerPanelsFile = Path.Combine(AppContext.BaseDirectory, "routerpanles.json");
 var builder = WebApplication.CreateBuilder(args);
 builder.Logging.AddFilter("Microsoft.AspNetCore.Hosting.Diagnostics", LogLevel.Warning);
@@ -49,7 +49,7 @@ builder.Services.ConfigureHttpJsonOptions(options =>
     );
 });
 
-string ProgramVerson = "2.1.0";
+string ProgramVerson = "2.3.0";
 
 // ============================================================
 // DATABASE
@@ -77,6 +77,10 @@ builder.Services.AddHttpsRedirection(options =>
 {
     options.HttpsPort = 443;
 });
+
+builder.Services.AddSingleton<
+    Iceburg.Conversion.Biamp.Tesira.ITesiraClientFactory,
+    Iceburg.Conversion.Biamp.Tesira.TesiraClientFactory>();
 
 const long maxUploadSize = 25L * 1024 * 1024 * 1024; // 25 GiB
 
@@ -163,6 +167,7 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
         context.Response.Redirect("/access-denied");
 
         return Task.CompletedTask;
+        
     };
 
 
@@ -216,10 +221,23 @@ app.Use(async (context, next) =>
 {
     bool isTallyApi =
         context.Request.Path.StartsWithSegments("/tally");
+    var remoteIp = context.Connection.RemoteIpAddress;
+
+    bool isAutoLoginDevice = false;
+
+    if (remoteIp != null)
+    {
+        var users = Database.GetUsers();
+
+        isAutoLoginDevice = users.Any(user =>
+            user.AutoLoginIps.Any(ipString =>
+                IPAddress.TryParse(ipString, out var configuredIp) &&
+                configuredIp.Equals(remoteIp)));
+    }
 
     // Tally is allowed over HTTP.
     // Everything else gets redirected to HTTPS.
-    if (!context.Request.IsHttps && !isTallyApi)
+    if (!context.Request.IsHttps && !isTallyApi && !isAutoLoginDevice)
     {
         var httpsUrl =
             $"https://{context.Request.Host.Host}:443" +
@@ -230,6 +248,7 @@ app.Use(async (context, next) =>
         context.Response.Redirect(httpsUrl);
         return;
     }
+
 
     if (debug)
     {
@@ -1340,6 +1359,7 @@ app.MapGet(
         }
         catch (HttpRequestException ex)
         {
+
             return Results.Problem(
                 $"Could not connect to destination server: {ex.Message}",
                 statusCode: 502
@@ -1370,7 +1390,7 @@ app.MapGet("/api/tally-database/export",
         return Results.File(
             System.Text.Encoding.UTF8.GetBytes(json),
             "application/json",
-            "iceburg-tally-database.json");
+            "iceburg-tally-database-"+DateTime.Now.ToString()+".json");
     })
     .RequireAuthorization();
 
@@ -1416,7 +1436,7 @@ app.MapGet("/api/database/export", (HttpContext httpContext) =>
     return Results.File(
         Encoding.UTF8.GetBytes(json),
         "application/json",
-        "iceburg-database.json"
+        "iceburg-database-"+DateTime.Now.ToString()+".json"
     );
 });
 
@@ -1486,6 +1506,48 @@ app.MapGet("/api/me", (HttpContext httpContext) =>
         verson = "Iceburg V" + ProgramVerson,
 
         role = httpContext.User.FindFirst(ClaimTypes.Role)?.Value
+    });
+})
+.RequireAuthorization();
+
+app.MapGet("/api/stats", (HttpContext httpContext) =>
+{
+    if (httpContext.User.Identity?.IsAuthenticated != true)
+    {
+        return Results.Unauthorized();
+    }
+    string Ipaddress = "";
+           
+
+    foreach (var ni in NetworkInterface.GetAllNetworkInterfaces())
+    {
+        if (ni.OperationalStatus !=
+            OperationalStatus.Up)
+        {
+            continue;
+        }
+
+        foreach (
+            var addr
+            in ni.GetIPProperties().UnicastAddresses)
+        {
+            if (addr.Address.AddressFamily ==
+                AddressFamily.InterNetwork)
+            {
+         
+                Ipaddress = Ipaddress + addr.Address + ", ";
+            }
+        }
+    }
+
+
+    return Results.Ok(new
+    {
+        ServerIP = Ipaddress,
+    
+
+        verson = "Iceburg V" + ProgramVerson,
+
     });
 })
 .RequireAuthorization();
@@ -1591,7 +1653,29 @@ app.MapGet("/api/nav", async (HttpContext httpContext) =>
                 new NavItem { Label = "Users", Url = "/admin/users.html" },
                 new NavItem { Label = "Devices", Url = "/admin/devices.html" },
                 new NavItem { Label = "Panels", Url = "/admin/routerpanels.html" },
-                new NavItem { Label = "Server Shell", Url = "/admin/debug.html" }
+                new NavItem { Label = "Server Shell", Url = "/admin/debug.html" },
+                new NavItem
+                {
+                    Label = "Export Database",
+                    Children = new List<NavItem>
+                    {
+                        new NavItem
+                        {
+                            Label = "Download Device Database",
+                            Url = "/api/database/export/"
+                        },
+                        new NavItem
+                        {
+                            Label = "Download Tally Database",
+                            Url = "/api/tally-database/export/"
+                        },
+                        new NavItem
+                        {
+                            Label = "Download Panle Database",
+                            Url = "/api/routerpanels/export/"
+                        }
+                    }
+                }
             }
         });
     }
@@ -1651,12 +1735,12 @@ deviceApi.MapGet("/getdevice", (HttpContext context) =>
     }).ToList());
 });
 
-app.MapGet("/api/device/getdevicestatus/{id}", async (string id,HttpContext context) =>
+app.MapGet("/api/device/getdevicestatus/{id}", async (string id,HttpContext context, ITesiraClientFactory factory) =>
 {
     if (!CanAccessDevice(context, id))
         return Results.Forbid();
 
-    var devicetest = new DeviceStatus();
+    var devicetest = new DeviceStatus(factory);
     return Results.Ok(await devicetest.Getstatus(id));
 })
 .RequireAuthorization();
@@ -1916,225 +2000,21 @@ app.MapGet("/api/devices/type/", (HttpContext httpContext) =>
             group = "Video",
             page = "zowietekpov.html"
         }
-    
-};
+         ,
+        ["15"] = new
+        {
+            name = "Biamp Tesira",
+            group = "Audio",
+            page = "/admin/routerpanels.html"
+        }
+
+    };
 
     return Results.Ok(devices);
 })
 .RequireAuthorization();
 
 //BMD Router
-// ============================================================
-// VIRTUAL ROUTER PANEL LAYOUT STORAGE + ROUTE ACTIONS
-// ============================================================
-var routerPanelsApi = app.MapGroup("/api/routerpanels").RequireAuthorization();
-
-routerPanelsApi.MapGet("/", async () =>
-{
-    if (!File.Exists(routerPanelsFile))
-    {
-        Directory.CreateDirectory(Path.GetDirectoryName(routerPanelsFile)!);
-        await File.WriteAllTextAsync(routerPanelsFile,
-            """{"version":1,"panels":[{"id":"panel-default","name":"Router Panel 1","width":1000,"height":600,"buttons":[] }]}""");
-    }
-
-    return Results.File(routerPanelsFile, "application/json");
-});
-
-routerPanelsApi.MapPost("/", async (HttpRequest request) =>
-{
-    try
-    {
-        using var document = await JsonDocument.ParseAsync(request.Body);
-        var root = document.RootElement;
-        if (root.ValueKind != JsonValueKind.Object ||
-            !root.TryGetProperty("panels", out var panels) ||
-            panels.ValueKind != JsonValueKind.Array)
-            return Results.BadRequest(new { error = "A panels array is required." });
-
-        if (panels.GetArrayLength() > 100)
-            return Results.BadRequest(new { error = "A maximum of 100 panels is supported." });
-
-        var normalized = JsonSerializer.Serialize(root, new JsonSerializerOptions { WriteIndented = true });
-        Directory.CreateDirectory(Path.GetDirectoryName(routerPanelsFile)!);
-        var temporaryFile = routerPanelsFile + ".tmp";
-        await File.WriteAllTextAsync(temporaryFile, normalized);
-        File.Move(temporaryFile, routerPanelsFile, true);
-        return Results.Ok(new { success = true });
-    }
-    catch (JsonException)
-    {
-        return Results.BadRequest(new { error = "The panel configuration is not valid JSON." });
-    }
-});
-
-// Read route indexes from JSON as integers or numeric strings. Videohub indexes
-// are zero-based, so input/output 0 are valid values.
-static bool TryReadRouteIndex(JsonElement element, string propertyName, out int value)
-{
-    value = 0;
-    if (element.ValueKind != JsonValueKind.Object)
-        return false;
-
-    foreach (var property in element.EnumerateObject())
-    {
-        if (!string.Equals(property.Name, propertyName, StringComparison.OrdinalIgnoreCase))
-            continue;
-
-        if (property.Value.ValueKind == JsonValueKind.Number)
-            return property.Value.TryGetInt32(out value) && value >= 0;
-
-        if (property.Value.ValueKind == JsonValueKind.String &&
-            int.TryParse(property.Value.GetString(), out value))
-            return value >= 0;
-
-        return false;
-    }
-
-    return false;
-}
-
-static string? TryReadRouteDeviceId(JsonElement element)
-{
-    if (element.ValueKind != JsonValueKind.Object)
-        return null;
-
-    foreach (var property in element.EnumerateObject())
-    {
-        if (string.Equals(property.Name, "deviceId", StringComparison.OrdinalIgnoreCase) &&
-            property.Value.ValueKind == JsonValueKind.String)
-            return property.Value.GetString();
-    }
-
-    return null;
-}
-
-static (bool Success, string? Error, JsonElement? Payload) ParseRouterCommandResult(string raw)
-{
-    try
-    {
-        using var parsed = JsonDocument.Parse(raw);
-        var root = parsed.RootElement;
-        if (root.ValueKind != JsonValueKind.Object)
-            return (false, "Videohub returned an unexpected response.", null);
-
-        if (root.TryGetProperty("success", out var success) && success.ValueKind == JsonValueKind.True)
-            return (true, null, root.Clone());
-
-        var error = root.TryGetProperty("error", out var errorValue)
-            ? errorValue.GetString()
-            : "Videohub did not confirm the route.";
-        return (false, error, root.Clone());
-    }
-    catch (JsonException)
-    {
-        return (false, string.IsNullOrWhiteSpace(raw) ? "Videohub returned an empty response." : raw, null);
-    }
-}
-
-// A virtual-panel button routes one Videohub input to one output.
-routerPanelsApi.MapPost("/route", async (HttpRequest request, HttpContext context) =>
-{
-    try
-    {
-        using var document = await JsonDocument.ParseAsync(request.Body);
-        var root = document.RootElement;
-        var deviceId = TryReadRouteDeviceId(root);
-        if (string.IsNullOrWhiteSpace(deviceId) ||
-            !TryReadRouteIndex(root, "input", out var input) ||
-            !TryReadRouteIndex(root, "output", out var output))
-            return Results.BadRequest(new { success = false, error = "A Videohub deviceId and non-negative integer input/output indexes are required." });
-
-        if (!CanAccessDevice(context, deviceId))
-            return Results.Forbid();
-
-        var router = new BMD_Router();
-        var raw = await router.setroute(deviceId, input.ToString(), output.ToString());
-        var parsed = ParseRouterCommandResult(raw);
-        if (!parsed.Success)
-            return Results.Json(new { success = false, error = parsed.Error, deviceId, input, output, routerResponse = parsed.Payload }, statusCode: StatusCodes.Status502BadGateway);
-
-        return Results.Ok(new { success = true, deviceId, input, output, routerResponse = parsed.Payload });
-    }
-    catch (JsonException)
-    {
-        return Results.BadRequest(new { success = false, error = "Invalid route request JSON." });
-    }
-});
-
-// Execute { routes: [{ deviceId, input, output }, ...] } in order.
-// Validate the entire batch before sending any commands; indexes are zero-based.
-routerPanelsApi.MapPost("/routes", async (HttpRequest request, HttpContext context) =>
-{
-    try
-    {
-        using var document = await JsonDocument.ParseAsync(request.Body);
-        var root = document.RootElement;
-        if (root.ValueKind != JsonValueKind.Object ||
-            !root.TryGetProperty("routes", out var routes) ||
-            routes.ValueKind != JsonValueKind.Array || routes.GetArrayLength() == 0)
-            return Results.BadRequest(new { success = false, error = "Request body must contain a non-empty routes array." });
-
-        if (routes.GetArrayLength() > 100)
-            return Results.BadRequest(new { success = false, error = "A maximum of 100 routes is supported per button." });
-
-        var validatedRoutes = new List<(string DeviceId, int Input, int Output)>();
-        var routeNumber = 0;
-        foreach (var route in routes.EnumerateArray())
-        {
-            routeNumber++;
-            var deviceId = TryReadRouteDeviceId(route);
-            if (string.IsNullOrWhiteSpace(deviceId) ||
-                !TryReadRouteIndex(route, "input", out var input) ||
-                !TryReadRouteIndex(route, "output", out var output))
-                return Results.BadRequest(new { success = false, error = $"Route {routeNumber} requires deviceId and non-negative integer input/output indexes." });
-
-            validatedRoutes.Add((deviceId, input, output));
-        }
-
-        // Authorize every target before executing any part of the batch.
-        if (validatedRoutes.Any(route => !CanAccessDevice(context, route.DeviceId)))
-            return Results.Forbid();
-
-        var router = new BMD_Router();
-        var results = new List<object>();
-        for (var index = 0; index < validatedRoutes.Count; index++)
-        {
-            var route = validatedRoutes[index];
-            var raw = await router.setroute(route.DeviceId, route.Input.ToString(), route.Output.ToString());
-            var parsed = ParseRouterCommandResult(raw);
-
-            if (!parsed.Success)
-            {
-                return Results.Json(new
-                {
-                    success = false,
-                    completed = results.Count,
-                    total = validatedRoutes.Count,
-                    failedRoute = index + 1,
-                    results,
-                    error = $"Route {index + 1} failed on router {route.DeviceId}: {parsed.Error}",
-                    routerResponse = parsed.Payload
-                }, statusCode: StatusCodes.Status502BadGateway);
-            }
-
-            results.Add(new
-            {
-                deviceId = route.DeviceId,
-                input = route.Input,
-                output = route.Output,
-                success = true,
-                routerResponse = parsed.Payload
-            });
-        }
-
-        return Results.Ok(new { success = true, completed = results.Count, total = validatedRoutes.Count, results });
-    }
-    catch (JsonException)
-    {
-        return Results.BadRequest(new { success = false, error = "Invalid multi-route request JSON." });
-    }
-});
 
 
 
@@ -2209,6 +2089,14 @@ TallyEndpoints.Map(
     RequireAllowedDevice,
     IsAdmin,
     CanAccessDevice);
+
+//Panle API
+panleEndpoints.Map(
+    app,
+    RequireAllowedDevice,
+    IsAdmin,
+    CanAccessDevice);
+
 
 // X32 HTTP API endpoints
 

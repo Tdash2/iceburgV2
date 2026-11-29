@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "2n65eFqRd6Q=",
+  "dgSpecHash": "7iJqytNaGqA=",
   "success": true,
   "projectFilePath": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\IceburgV2.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\tj\\.nuget\\packages\\bouncycastle.cryptography\\2.7.0\\bouncycastle.cryptography.2.7.0.nupkg.sha512",
+    "C:\\Users\\tj\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\tj\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\tj\\.nuget\\packages\\ssh.net\\2026.0.1\\ssh.net.2026.0.1.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "zHw8PXZ6anFaM1XaxXU9MjwtY/X03TX75OnJt1Xx+jo=",
+  "Hash": "oYPk0GBc0OYyILZ03vjLE8IFFAXmXsBkX88E0uhIcsg=",
   "Source": "IceburgV2",
   "BasePath": "_content/IceburgV2",
   "Mode": "Default",
@@ -101,12 +101,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\servertoservertally.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-6utv3rmado.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-n2h6e4lkj6.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "upload8x8/index#[.{fingerprint=6utv3rmado}]?.html.gz",
+      "RelativePath": "upload8x8/index#[.{fingerprint=n2h6e4lkj6}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -115,8 +115,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\index.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "v5okwcppwy",
-      "Integrity": "U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc=",
+      "Fingerprint": "s7qoaxkzom",
+      "Integrity": "SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\index.html"
@@ -185,12 +185,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\ajafs2.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-bnann183m4.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-f8li64mj7j.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "header#[.{fingerprint=bnann183m4}]?.js.gz",
+      "RelativePath": "header#[.{fingerprint=f8li64mj7j}]?.js.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -199,8 +199,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\header.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "vjo1i0u6q7",
-      "Integrity": "dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE=",
+      "Fingerprint": "962cmkjxpc",
+      "Integrity": "/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\header.js"
@@ -374,12 +374,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\BMD-SmartScope.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-d07dv56x5s.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-9p934qcr7q.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "tallygrid#[.{fingerprint=d07dv56x5s}]?.html.gz",
+      "RelativePath": "tallygrid#[.{fingerprint=9p934qcr7q}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -388,8 +388,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\tallygrid.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "0ovo6mk9h1",
-      "Integrity": "sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA=",
+      "Fingerprint": "4z5wi4bzlw",
+      "Integrity": "QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\tallygrid.html"
@@ -416,12 +416,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\depends\\bootstrap.min.css"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-rujf4dg7bl.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-bwz3vm46ug.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "dashboard#[.{fingerprint=rujf4dg7bl}]?.html.gz",
+      "RelativePath": "dashboard#[.{fingerprint=bwz3vm46ug}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -430,19 +430,19 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\dashboard.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "u4h53f3thj",
-      "Integrity": "/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ=",
+      "Fingerprint": "teapc8lq4u",
+      "Integrity": "C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\dashboard.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-hh93k8a58h.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-1u5wakxm8e.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "admin/routerpanels#[.{fingerprint=hh93k8a58h}]?.html.gz",
+      "RelativePath": "admin/routerpanels#[.{fingerprint=1u5wakxm8e}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -451,8 +451,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\routerpanels.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "boqzmkwuh5",
-      "Integrity": "y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo=",
+      "Fingerprint": "y1g2f7mbfa",
+      "Integrity": "OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\routerpanels.html"
@@ -500,6 +500,27 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\hyperdeck.html"
     },
     {
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\o0ig5xekdy-5ipweew5fc.gz",
+      "SourceId": "IceburgV2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
+      "BasePath": "_content/IceburgV2",
+      "RelativePath": "manifest#[.{fingerprint=5ipweew5fc}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\manifest.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\manifest.json"
+    },
+    {
       "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\okobdvbsjo-ru0oetttc5.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
@@ -521,12 +542,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\favacon.ico"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-8yl0ib60ev.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-kz3so7xwrh.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "login#[.{fingerprint=8yl0ib60ev}]?.html.gz",
+      "RelativePath": "login#[.{fingerprint=kz3so7xwrh}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -535,19 +556,19 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\login.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "6q4uvhm09r",
-      "Integrity": "ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww=",
+      "Fingerprint": "w9kw9u662w",
+      "Integrity": "pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\login.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-ki88azg11a.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-svnurnk7w1.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "panle#[.{fingerprint=ki88azg11a}]?.html.gz",
+      "RelativePath": "panle#[.{fingerprint=svnurnk7w1}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -556,8 +577,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\panle.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "nwrbm3hdxg",
-      "Integrity": "B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA=",
+      "Fingerprint": "a56sehmcdn",
+      "Integrity": "4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\panle.html"
@@ -605,12 +626,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\magewell-decoder.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-r02ndpx42s.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-4lwgbownlr.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "uploadross/index#[.{fingerprint=r02ndpx42s}]?.html.gz",
+      "RelativePath": "uploadross/index#[.{fingerprint=4lwgbownlr}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -619,8 +640,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\index.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "v6au9t1euu",
-      "Integrity": "6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8=",
+      "Fingerprint": "cbx3rrnshp",
+      "Integrity": "aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\index.html"
@@ -668,12 +689,12 @@
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\x32.html"
     },
     {
-      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-ruoq9o4yzy.gz",
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-hljev2fos5.gz",
       "SourceId": "IceburgV2",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\",
       "BasePath": "_content/IceburgV2",
-      "RelativePath": "admin/devices#[.{fingerprint=ruoq9o4yzy}]?.html.gz",
+      "RelativePath": "admin/devices#[.{fingerprint=hljev2fos5}]?.html.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -682,8 +703,8 @@
       "RelatedAsset": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\devices.html",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "3ognr1h28h",
-      "Integrity": "3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q=",
+      "Fingerprint": "0vzrhdaa8o",
+      "Integrity": "tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\devices.html"
@@ -766,8 +787,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "ruoq9o4yzy",
-      "Integrity": "U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg=",
+      "Fingerprint": "hljev2fos5",
+      "Integrity": "S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\admin\\devices.html"
@@ -787,8 +808,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "hh93k8a58h",
-      "Integrity": "OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=",
+      "Fingerprint": "1u5wakxm8e",
+      "Integrity": "iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\admin\\routerpanels.html"
@@ -955,8 +976,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "rujf4dg7bl",
-      "Integrity": "vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y=",
+      "Fingerprint": "bwz3vm46ug",
+      "Integrity": "hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\dashboard.html"
@@ -1102,8 +1123,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "bnann183m4",
-      "Integrity": "WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q=",
+      "Fingerprint": "f8li64mj7j",
+      "Integrity": "AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\header.js"
@@ -1207,8 +1228,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "8yl0ib60ev",
-      "Integrity": "IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=",
+      "Fingerprint": "kz3so7xwrh",
+      "Integrity": "0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\login.html"
@@ -1233,6 +1254,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\magewell-decoder.html"
+    },
+    {
+      "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\manifest.json",
+      "SourceId": "IceburgV2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\",
+      "BasePath": "_content/IceburgV2",
+      "RelativePath": "manifest#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\manifest.json"
     },
     {
       "Identity": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\og9905.html",
@@ -1270,8 +1312,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "ki88azg11a",
-      "Integrity": "5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=",
+      "Fingerprint": "svnurnk7w1",
+      "Integrity": "aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\panle.html"
@@ -1354,8 +1396,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "d07dv56x5s",
-      "Integrity": "vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o=",
+      "Fingerprint": "9p934qcr7q",
+      "Integrity": "3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\tallygrid.html"
@@ -1396,8 +1438,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "772w90hriz",
-      "Integrity": "I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI=",
+      "Fingerprint": "86o7yr7jcw",
+      "Integrity": "IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\upload8x8\\firmware.bin"
@@ -1417,8 +1459,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "6utv3rmado",
-      "Integrity": "MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=",
+      "Fingerprint": "n2h6e4lkj6",
+      "Integrity": "70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\upload8x8\\index.html"
@@ -1438,8 +1480,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "px1tfg7h0a",
-      "Integrity": "8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI=",
+      "Fingerprint": "zxacmndkak",
+      "Integrity": "mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploadross\\firmware.bin"
@@ -1459,8 +1501,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "r02ndpx42s",
-      "Integrity": "BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=",
+      "Fingerprint": "4lwgbownlr",
+      "Integrity": "+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploadross\\index.html"
@@ -1808,13 +1850,13 @@
       ]
     },
     {
-      "Route": "admin/devices.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-ruoq9o4yzy.gz",
+      "Route": "admin/devices.hljev2fos5.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-hljev2fos5.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000177085178"
+          "Quality": "0.000176087339"
         }
       ],
       "ResponseHeaders": [
@@ -1824,19 +1866,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5646"
+          "Value": "5678"
         },
         {
           "Name": "ETag",
-          "Value": "\"3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q=\""
+          "Value": "\"tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -1852,18 +1894,26 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg=\""
+          "Value": "W/\"S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc=\""
         }
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "hljev2fos5"
+        },
+        {
+          "Name": "label",
+          "Value": "admin/devices.html"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg="
+          "Value": "sha256-S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc="
         }
       ]
     },
     {
-      "Route": "admin/devices.html",
+      "Route": "admin/devices.hljev2fos5.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\devices.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -1873,7 +1923,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "37320"
+          "Value": "37491"
         },
         {
           "Name": "Content-Type",
@@ -1881,121 +1931,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg=\""
+          "Value": "\"S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg="
-        }
-      ]
-    },
-    {
-      "Route": "admin/devices.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-ruoq9o4yzy.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5646"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q="
-        }
-      ]
-    },
-    {
-      "Route": "admin/devices.ruoq9o4yzy.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-ruoq9o4yzy.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000177085178"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5646"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
         },
         {
           "Name": "Cache-Control",
           "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ruoq9o4yzy"
+          "Value": "hljev2fos5"
         },
         {
           "Name": "label",
@@ -2003,13 +1953,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg="
+          "Value": "sha256-S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc="
         }
       ]
     },
     {
-      "Route": "admin/devices.ruoq9o4yzy.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\devices.html",
+      "Route": "admin/devices.hljev2fos5.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-hljev2fos5.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2018,7 +1968,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "37320"
+          "Value": "5678"
         },
         {
           "Name": "Content-Type",
@@ -2026,56 +1976,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg=\""
+          "Value": "\"tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "ruoq9o4yzy"
-        },
-        {
-          "Name": "label",
-          "Value": "admin/devices.html"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-U8nEC06b7ktbIjoQWUHTYyQqkqub/rW7Ymxm8k44Tyg="
-        }
-      ]
-    },
-    {
-      "Route": "admin/devices.ruoq9o4yzy.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-ruoq9o4yzy.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5646"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 24 Sep 2026 02:58:46 GMT"
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2093,7 +1998,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ruoq9o4yzy"
+          "Value": "hljev2fos5"
         },
         {
           "Name": "label",
@@ -2101,18 +2006,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-3RzIfz1cmdS8EZ8tXwg5Rm20fYboDBscUZjD2+E5w6Q="
+          "Value": "sha256-tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo="
         }
       ]
     },
     {
-      "Route": "admin/routerpanels.hh93k8a58h.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-hh93k8a58h.gz",
+      "Route": "admin/devices.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-hljev2fos5.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000077477338"
+          "Quality": "0.000176087339"
         }
       ],
       "ResponseHeaders": [
@@ -2122,15 +2027,152 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12906"
+          "Value": "5678"
         },
         {
           "Name": "ETag",
-          "Value": "\"y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo=\""
+          "Value": "\"tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc="
+        }
+      ]
+    },
+    {
+      "Route": "admin/devices.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\devices.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "37491"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S+4tUCJQ1w37ywtAzTUzpfIZgHm9+X+xPEiBFrazQHc="
+        }
+      ]
+    },
+    {
+      "Route": "admin/devices.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\xfkvnmacgo-hljev2fos5.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5678"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Nov 2026 18:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tOyAZytrD0Lvyjp7q5cNCl87KwoTvcC/o+tlS07Vkgo="
+        }
+      ]
+    },
+    {
+      "Route": "admin/routerpanels.1u5wakxm8e.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-1u5wakxm8e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000051883366"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19273"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2150,13 +2192,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=\""
+          "Value": "W/\"iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "hh93k8a58h"
+          "Value": "1u5wakxm8e"
         },
         {
           "Name": "label",
@@ -2164,12 +2206,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc="
+          "Value": "sha256-iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ="
         }
       ]
     },
     {
-      "Route": "admin/routerpanels.hh93k8a58h.html",
+      "Route": "admin/routerpanels.1u5wakxm8e.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\admin\\routerpanels.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2179,7 +2221,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "69312"
+          "Value": "102648"
         },
         {
           "Name": "Content-Type",
@@ -2187,11 +2229,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=\""
+          "Value": "\"iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2201,7 +2243,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "hh93k8a58h"
+          "Value": "1u5wakxm8e"
         },
         {
           "Name": "label",
@@ -2209,13 +2251,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc="
+          "Value": "sha256-iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ="
         }
       ]
     },
     {
-      "Route": "admin/routerpanels.hh93k8a58h.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-hh93k8a58h.gz",
+      "Route": "admin/routerpanels.1u5wakxm8e.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-1u5wakxm8e.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2224,7 +2266,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12906"
+          "Value": "19273"
         },
         {
           "Name": "Content-Type",
@@ -2232,11 +2274,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo=\""
+          "Value": "\"OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2254,7 +2296,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "hh93k8a58h"
+          "Value": "1u5wakxm8e"
         },
         {
           "Name": "label",
@@ -2262,18 +2304,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo="
+          "Value": "sha256-OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo="
         }
       ]
     },
     {
       "Route": "admin/routerpanels.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-hh93k8a58h.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-1u5wakxm8e.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000077477338"
+          "Quality": "0.000051883366"
         }
       ],
       "ResponseHeaders": [
@@ -2283,15 +2325,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12906"
+          "Value": "19273"
         },
         {
           "Name": "ETag",
-          "Value": "\"y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo=\""
+          "Value": "\"OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2311,13 +2353,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=\""
+          "Value": "W/\"iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc="
+          "Value": "sha256-iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ="
         }
       ]
     },
@@ -2332,7 +2374,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "69312"
+          "Value": "102648"
         },
         {
           "Name": "Content-Type",
@@ -2340,11 +2382,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc=\""
+          "Value": "\"iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2354,13 +2396,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-OxlOvGc1IgrZTLaPNcTGFLFeuVdadqAS84rK6TMA7qc="
+          "Value": "sha256-iY/WQGOZ2hROewFjBPPOGGCcJ9mZzsdk004w6uMtmPQ="
         }
       ]
     },
     {
       "Route": "admin/routerpanels.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-hh93k8a58h.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\l23ybshutr-1u5wakxm8e.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2369,7 +2411,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12906"
+          "Value": "19273"
         },
         {
           "Name": "Content-Type",
@@ -2377,11 +2419,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo=\""
+          "Value": "\"OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 04 Nov 2026 16:54:44 GMT"
+          "Value": "Sun, 29 Nov 2026 17:58:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2399,7 +2441,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-y5fE5+HpqKFaM3wd4lg3qmO3oVwTdcyOjE8qjM6uWZo="
+          "Value": "sha256-OjfE7YIb8Mqpqz2KnLLDkN6V83yYQYy2oetl2HNCUDo="
         }
       ]
     },
@@ -4490,13 +4532,13 @@
       ]
     },
     {
-      "Route": "dashboard.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-rujf4dg7bl.gz",
+      "Route": "dashboard.bwz3vm46ug.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-bwz3vm46ug.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000195427008"
+          "Quality": "0.000195388824"
         }
       ],
       "ResponseHeaders": [
@@ -4506,19 +4548,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5116"
+          "Value": "5117"
         },
         {
           "Name": "ETag",
-          "Value": "\"/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ=\""
+          "Value": "\"C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -4534,18 +4576,26 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y=\""
+          "Value": "W/\"hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4=\""
         }
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "bwz3vm46ug"
+        },
+        {
+          "Name": "label",
+          "Value": "dashboard.html"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y="
+          "Value": "sha256-hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4="
         }
       ]
     },
     {
-      "Route": "dashboard.html",
+      "Route": "dashboard.bwz3vm46ug.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\dashboard.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4555,7 +4605,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "36083"
+          "Value": "36085"
         },
         {
           "Name": "Content-Type",
@@ -4563,121 +4613,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y=\""
+          "Value": "\"hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y="
-        }
-      ]
-    },
-    {
-      "Route": "dashboard.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-rujf4dg7bl.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5116"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ="
-        }
-      ]
-    },
-    {
-      "Route": "dashboard.rujf4dg7bl.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-rujf4dg7bl.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000195427008"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5116"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
         },
         {
           "Name": "Cache-Control",
           "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "rujf4dg7bl"
+          "Value": "bwz3vm46ug"
         },
         {
           "Name": "label",
@@ -4685,13 +4635,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y="
+          "Value": "sha256-hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4="
         }
       ]
     },
     {
-      "Route": "dashboard.rujf4dg7bl.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\dashboard.html",
+      "Route": "dashboard.bwz3vm46ug.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-bwz3vm46ug.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4700,7 +4650,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "36083"
+          "Value": "5117"
         },
         {
           "Name": "Content-Type",
@@ -4708,56 +4658,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y=\""
+          "Value": "\"C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "rujf4dg7bl"
-        },
-        {
-          "Name": "label",
-          "Value": "dashboard.html"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-vVVgwBNv/aXuWz9NKiVRtns2qBPTUAhxOcVnEnO9Q6Y="
-        }
-      ]
-    },
-    {
-      "Route": "dashboard.rujf4dg7bl.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-rujf4dg7bl.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5116"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 01:18:47 GMT"
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4775,7 +4680,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "rujf4dg7bl"
+          "Value": "bwz3vm46ug"
         },
         {
           "Name": "label",
@@ -4783,7 +4688,144 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-/tT3HmWhQZkfJSdr/RdgIssg4vNHkRxXicsh1qcjNiQ="
+          "Value": "sha256-C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI="
+        }
+      ]
+    },
+    {
+      "Route": "dashboard.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-bwz3vm46ug.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000195388824"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5117"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4="
+        }
+      ]
+    },
+    {
+      "Route": "dashboard.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\dashboard.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "36085"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hdD46iIA/L2x6KK6NG6bM82RmE2DRBcIaxnNuarKaq4="
+        }
+      ]
+    },
+    {
+      "Route": "dashboard.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\kpfn3dks1g-bwz3vm46ug.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5117"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 02:41:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-C4PqNN0OkQz3PBQ7wG816kNvJo3FEDuiEQ93T8K7WlI="
         }
       ]
     },
@@ -6576,13 +6618,13 @@
       ]
     },
     {
-      "Route": "header.bnann183m4.js",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-bnann183m4.gz",
+      "Route": "header.f8li64mj7j.js",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-f8li64mj7j.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000252397779"
+          "Quality": "0.000183823529"
         }
       ],
       "ResponseHeaders": [
@@ -6592,15 +6634,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3961"
+          "Value": "5439"
         },
         {
           "Name": "ETag",
-          "Value": "\"dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE=\""
+          "Value": "\"/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6620,13 +6662,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q=\""
+          "Value": "W/\"AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "bnann183m4"
+          "Value": "f8li64mj7j"
         },
         {
           "Name": "label",
@@ -6634,12 +6676,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q="
+          "Value": "sha256-AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ="
         }
       ]
     },
     {
-      "Route": "header.bnann183m4.js",
+      "Route": "header.f8li64mj7j.js",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\header.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -6649,7 +6691,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "22987"
+          "Value": "33202"
         },
         {
           "Name": "Content-Type",
@@ -6657,11 +6699,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q=\""
+          "Value": "\"AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6671,7 +6713,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "bnann183m4"
+          "Value": "f8li64mj7j"
         },
         {
           "Name": "label",
@@ -6679,13 +6721,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q="
+          "Value": "sha256-AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ="
         }
       ]
     },
     {
-      "Route": "header.bnann183m4.js.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-bnann183m4.gz",
+      "Route": "header.f8li64mj7j.js.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-f8li64mj7j.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6694,7 +6736,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3961"
+          "Value": "5439"
         },
         {
           "Name": "Content-Type",
@@ -6702,11 +6744,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE=\""
+          "Value": "\"/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6724,7 +6766,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "bnann183m4"
+          "Value": "f8li64mj7j"
         },
         {
           "Name": "label",
@@ -6732,18 +6774,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE="
+          "Value": "sha256-/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ="
         }
       ]
     },
     {
       "Route": "header.js",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-bnann183m4.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-f8li64mj7j.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000252397779"
+          "Quality": "0.000183823529"
         }
       ],
       "ResponseHeaders": [
@@ -6753,15 +6795,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3961"
+          "Value": "5439"
         },
         {
           "Name": "ETag",
-          "Value": "\"dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE=\""
+          "Value": "\"/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6781,13 +6823,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q=\""
+          "Value": "W/\"AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q="
+          "Value": "sha256-AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ="
         }
       ]
     },
@@ -6802,7 +6844,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "22987"
+          "Value": "33202"
         },
         {
           "Name": "Content-Type",
@@ -6810,11 +6852,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q=\""
+          "Value": "\"AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6824,13 +6866,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-WQ/eKs+Bp9im0ofD7pqt5orILVSnqGGhkyhAPP/XI7Q="
+          "Value": "sha256-AU6xVy4QHjiYYk0XAui5Q5Q5sGXchlqprRGSgP93iPQ="
         }
       ]
     },
     {
       "Route": "header.js.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-bnann183m4.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\90d9fx4z1r-f8li64mj7j.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6839,7 +6881,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3961"
+          "Value": "5439"
         },
         {
           "Name": "Content-Type",
@@ -6847,11 +6889,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE=\""
+          "Value": "\"/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 02:47:13 GMT"
+          "Value": "Sun, 29 Nov 2026 19:26:15 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6869,7 +6911,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dRvihpPxvdHS/4/nkkEimGnssSBw56AHzyxsvg4mHrE="
+          "Value": "sha256-/1NBhJVpOayQz+QdwPsvY/+1u4MEzZyECpHOW3d4oFQ="
         }
       ]
     },
@@ -7850,13 +7892,13 @@
       ]
     },
     {
-      "Route": "login.8yl0ib60ev.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-8yl0ib60ev.gz",
+      "Route": "login.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-kz3so7xwrh.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000232720503"
+          "Quality": "0.000231267345"
         }
       ],
       "ResponseHeaders": [
@@ -7866,19 +7908,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4296"
+          "Value": "4323"
         },
         {
           "Name": "ETag",
-          "Value": "\"ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww=\""
+          "Value": "\"pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -7894,26 +7936,18 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=\""
+          "Value": "W/\"0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=\""
         }
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "8yl0ib60ev"
-        },
-        {
-          "Name": "label",
-          "Value": "login.html"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA="
+          "Value": "sha256-0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU="
         }
       ]
     },
     {
-      "Route": "login.8yl0ib60ev.html",
+      "Route": "login.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\login.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -7923,7 +7957,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "23137"
+          "Value": "23175"
         },
         {
           "Name": "Content-Type",
@@ -7931,11 +7965,156 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=\""
+          "Value": "\"0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU="
+        }
+      ]
+    },
+    {
+      "Route": "login.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-kz3so7xwrh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4323"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ="
+        }
+      ]
+    },
+    {
+      "Route": "login.kz3so7xwrh.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-kz3so7xwrh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000231267345"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4323"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kz3so7xwrh"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU="
+        }
+      ]
+    },
+    {
+      "Route": "login.kz3so7xwrh.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23175"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7945,7 +8124,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "8yl0ib60ev"
+          "Value": "kz3so7xwrh"
         },
         {
           "Name": "label",
@@ -7953,13 +8132,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA="
+          "Value": "sha256-0FiC6dBjQvzCux2n7vnB2RHhPK4fTgFun9n2U2eWyLU="
         }
       ]
     },
     {
-      "Route": "login.8yl0ib60ev.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-8yl0ib60ev.gz",
+      "Route": "login.kz3so7xwrh.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-kz3so7xwrh.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7968,7 +8147,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4296"
+          "Value": "4323"
         },
         {
           "Name": "Content-Type",
@@ -7976,11 +8155,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww=\""
+          "Value": "\"pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
+          "Value": "Wed, 18 Nov 2026 03:16:41 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7998,7 +8177,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "8yl0ib60ev"
+          "Value": "kz3so7xwrh"
         },
         {
           "Name": "label",
@@ -8006,144 +8185,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww="
-        }
-      ]
-    },
-    {
-      "Route": "login.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-8yl0ib60ev.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000232720503"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "4296"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA="
-        }
-      ]
-    },
-    {
-      "Route": "login.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\login.html",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "23137"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-IC1nvfEsVP99MqdO9jKMgDZJpz/53Dcrb87k8ApaWZA="
-        }
-      ]
-    },
-    {
-      "Route": "login.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\pg787zh4me-8yl0ib60ev.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "4296"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 16:05:31 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-ksm6JuhmshOuZnmaoLbWPZLmSlSgP4iL5d1+vCbu9ww="
+          "Value": "sha256-pO/Ogz3T244YC73mZfh7hyUXnjD6ikPHK1wlZwJ6CiQ="
         }
       ]
     },
@@ -8442,6 +8484,304 @@
         {
           "Name": "integrity",
           "Value": "sha256-fMqJabZx0eb1jkKmbHE8MxdozIoy50yuUdGpWXPdnhw="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.5ipweew5fc.json",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\o0ig5xekdy-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "manifest.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.5ipweew5fc.json",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\manifest.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "manifest.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.5ipweew5fc.json.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\o0ig5xekdy-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "manifest.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.json",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\o0ig5xekdy-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.json",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\manifest.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "manifest.json.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\o0ig5xekdy-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 29 Nov 2026 17:35:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
         }
       ]
     },
@@ -8745,12 +9085,12 @@
     },
     {
       "Route": "panle.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-ki88azg11a.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-svnurnk7w1.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000224517288"
+          "Quality": "0.000122729504"
         }
       ],
       "ResponseHeaders": [
@@ -8760,15 +9100,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4453"
+          "Value": "8147"
         },
         {
           "Name": "ETag",
-          "Value": "\"B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA=\""
+          "Value": "\"4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -8788,13 +9128,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=\""
+          "Value": "W/\"aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY="
+          "Value": "sha256-aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM="
         }
       ]
     },
@@ -8809,7 +9149,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18758"
+          "Value": "40086"
         },
         {
           "Name": "Content-Type",
@@ -8817,11 +9157,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=\""
+          "Value": "\"aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -8831,13 +9171,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY="
+          "Value": "sha256-aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM="
         }
       ]
     },
     {
       "Route": "panle.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-ki88azg11a.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-svnurnk7w1.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8846,7 +9186,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4453"
+          "Value": "8147"
         },
         {
           "Name": "Content-Type",
@@ -8854,11 +9194,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA=\""
+          "Value": "\"4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -8876,18 +9216,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA="
+          "Value": "sha256-4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ="
         }
       ]
     },
     {
-      "Route": "panle.ki88azg11a.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-ki88azg11a.gz",
+      "Route": "panle.svnurnk7w1.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-svnurnk7w1.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000224517288"
+          "Quality": "0.000122729504"
         }
       ],
       "ResponseHeaders": [
@@ -8897,15 +9237,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4453"
+          "Value": "8147"
         },
         {
           "Name": "ETag",
-          "Value": "\"B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA=\""
+          "Value": "\"4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -8925,13 +9265,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=\""
+          "Value": "W/\"aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ki88azg11a"
+          "Value": "svnurnk7w1"
         },
         {
           "Name": "label",
@@ -8939,12 +9279,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY="
+          "Value": "sha256-aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM="
         }
       ]
     },
     {
-      "Route": "panle.ki88azg11a.html",
+      "Route": "panle.svnurnk7w1.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\panle.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -8954,7 +9294,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18758"
+          "Value": "40086"
         },
         {
           "Name": "Content-Type",
@@ -8962,11 +9302,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY=\""
+          "Value": "\"aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -8976,7 +9316,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ki88azg11a"
+          "Value": "svnurnk7w1"
         },
         {
           "Name": "label",
@@ -8984,13 +9324,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-5Cy9/iyD9Av2L62YNDC3tcnEmWPJ4nKjd5TeeEK3tdY="
+          "Value": "sha256-aIuTHmCNeEteSASbqSeb7VVc3t5riP/e/7EIZBJuVxM="
         }
       ]
     },
     {
-      "Route": "panle.ki88azg11a.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-ki88azg11a.gz",
+      "Route": "panle.svnurnk7w1.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\qgc4m6wh6g-svnurnk7w1.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8999,7 +9339,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4453"
+          "Value": "8147"
         },
         {
           "Name": "Content-Type",
@@ -9007,11 +9347,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA=\""
+          "Value": "\"4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 05 Nov 2026 22:19:26 GMT"
+          "Value": "Sun, 29 Nov 2026 19:17:38 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -9029,7 +9369,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ki88azg11a"
+          "Value": "svnurnk7w1"
         },
         {
           "Name": "label",
@@ -9037,7 +9377,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-B3RWli1b+WdY8ex7C+mFRjZwPGbwpVPqikq1QKE9qCA="
+          "Value": "sha256-4t/gS1WAc7OJCxwKdG+AgU62YBz7m2fs9UWwVZSgmcQ="
         }
       ]
     },
@@ -9936,13 +10276,13 @@
       ]
     },
     {
-      "Route": "tallygrid.d07dv56x5s.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-d07dv56x5s.gz",
+      "Route": "tallygrid.9p934qcr7q.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-9p934qcr7q.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000093984962"
+          "Quality": "0.000088059176"
         }
       ],
       "ResponseHeaders": [
@@ -9952,15 +10292,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "10639"
+          "Value": "11355"
         },
         {
           "Name": "ETag",
-          "Value": "\"sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA=\""
+          "Value": "\"QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -9980,13 +10320,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o=\""
+          "Value": "W/\"3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "d07dv56x5s"
+          "Value": "9p934qcr7q"
         },
         {
           "Name": "label",
@@ -9994,12 +10334,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o="
+          "Value": "sha256-3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s="
         }
       ]
     },
     {
-      "Route": "tallygrid.d07dv56x5s.html",
+      "Route": "tallygrid.9p934qcr7q.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\tallygrid.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -10009,7 +10349,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "77939"
+          "Value": "87159"
         },
         {
           "Name": "Content-Type",
@@ -10017,11 +10357,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o=\""
+          "Value": "\"3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10031,7 +10371,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "d07dv56x5s"
+          "Value": "9p934qcr7q"
         },
         {
           "Name": "label",
@@ -10039,13 +10379,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o="
+          "Value": "sha256-3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s="
         }
       ]
     },
     {
-      "Route": "tallygrid.d07dv56x5s.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-d07dv56x5s.gz",
+      "Route": "tallygrid.9p934qcr7q.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-9p934qcr7q.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -10054,7 +10394,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "10639"
+          "Value": "11355"
         },
         {
           "Name": "Content-Type",
@@ -10062,11 +10402,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA=\""
+          "Value": "\"QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10084,7 +10424,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "d07dv56x5s"
+          "Value": "9p934qcr7q"
         },
         {
           "Name": "label",
@@ -10092,18 +10432,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA="
+          "Value": "sha256-QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50="
         }
       ]
     },
     {
       "Route": "tallygrid.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-d07dv56x5s.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-9p934qcr7q.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000093984962"
+          "Quality": "0.000088059176"
         }
       ],
       "ResponseHeaders": [
@@ -10113,15 +10453,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "10639"
+          "Value": "11355"
         },
         {
           "Name": "ETag",
-          "Value": "\"sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA=\""
+          "Value": "\"QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10141,13 +10481,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o=\""
+          "Value": "W/\"3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o="
+          "Value": "sha256-3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s="
         }
       ]
     },
@@ -10162,7 +10502,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "77939"
+          "Value": "87159"
         },
         {
           "Name": "Content-Type",
@@ -10170,11 +10510,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o=\""
+          "Value": "\"3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10184,13 +10524,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-vbf+Xlubwbc5Az3Z7y2awMXo/oGgdVHhWhYY4yTP34o="
+          "Value": "sha256-3f9xw1oLiu8rj05qetU7pwOBsKAbSqM5utNHBU5hp2s="
         }
       ]
     },
     {
       "Route": "tallygrid.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-d07dv56x5s.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\jbr6thvk5v-9p934qcr7q.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -10199,7 +10539,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "10639"
+          "Value": "11355"
         },
         {
           "Name": "Content-Type",
@@ -10207,11 +10547,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA=\""
+          "Value": "\"QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sun, 25 Oct 2026 17:49:43 GMT"
+          "Value": "Wed, 25 Nov 2026 14:12:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10229,7 +10569,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-sOvHW61+XQm0NasyIrwEAC7UNCZKJopryDfvX2+LtuA="
+          "Value": "sha256-QDhsxQPU2Etaaa/0i8cP4YXuFXQMfcpirhRJBCizM50="
         }
       ]
     },
@@ -10532,7 +10872,7 @@
       ]
     },
     {
-      "Route": "upload8x8/firmware.772w90hriz.bin",
+      "Route": "upload8x8/firmware.86o7yr7jcw.bin",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\firmware.bin",
       "Selectors": [],
       "ResponseHeaders": [
@@ -10550,11 +10890,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI=\""
+          "Value": "\"IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 27 Jul 2026 22:44:59 GMT"
+          "Value": "Tue, 10 Nov 2026 05:43:28 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10564,7 +10904,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "772w90hriz"
+          "Value": "86o7yr7jcw"
         },
         {
           "Name": "label",
@@ -10572,7 +10912,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI="
+          "Value": "sha256-IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk="
         }
       ]
     },
@@ -10595,11 +10935,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI=\""
+          "Value": "\"IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 27 Jul 2026 22:44:59 GMT"
+          "Value": "Tue, 10 Nov 2026 05:43:28 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10609,18 +10949,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-I0yMVk55p3Yy7udjLdKPbPQS72M7hfzOdLenx3UwBgI="
+          "Value": "sha256-IFQgZAhCIK8l7iKq4frZqTZlyuK5nBWlKnBnXysUXlk="
         }
       ]
     },
     {
-      "Route": "upload8x8/index.6utv3rmado.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-6utv3rmado.gz",
+      "Route": "upload8x8/index.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-n2h6e4lkj6.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000942507069"
+          "Quality": "0.000951474786"
         }
       ],
       "ResponseHeaders": [
@@ -10630,19 +10970,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1060"
+          "Value": "1050"
         },
         {
           "Name": "ETag",
-          "Value": "\"U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc=\""
+          "Value": "\"SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -10658,26 +10998,18 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=\""
+          "Value": "W/\"70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=\""
         }
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "6utv3rmado"
-        },
-        {
-          "Name": "label",
-          "Value": "upload8x8/index.html"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY="
+          "Value": "sha256-70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM="
         }
       ]
     },
     {
-      "Route": "upload8x8/index.6utv3rmado.html",
+      "Route": "upload8x8/index.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\index.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -10687,7 +11019,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2474"
+          "Value": "2457"
         },
         {
           "Name": "Content-Type",
@@ -10695,11 +11027,156 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=\""
+          "Value": "\"70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM="
+        }
+      ]
+    },
+    {
+      "Route": "upload8x8/index.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-n2h6e4lkj6.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1050"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY="
+        }
+      ]
+    },
+    {
+      "Route": "upload8x8/index.n2h6e4lkj6.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-n2h6e4lkj6.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000951474786"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1050"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n2h6e4lkj6"
+        },
+        {
+          "Name": "label",
+          "Value": "upload8x8/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM="
+        }
+      ]
+    },
+    {
+      "Route": "upload8x8/index.n2h6e4lkj6.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2457"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10709,7 +11186,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "6utv3rmado"
+          "Value": "n2h6e4lkj6"
         },
         {
           "Name": "label",
@@ -10717,13 +11194,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY="
+          "Value": "sha256-70lKeg0bgW91P9SAYX+c077l6tef2CkbzVCBvGdqzwM="
         }
       ]
     },
     {
-      "Route": "upload8x8/index.6utv3rmado.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-6utv3rmado.gz",
+      "Route": "upload8x8/index.n2h6e4lkj6.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-n2h6e4lkj6.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -10732,7 +11209,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1060"
+          "Value": "1050"
         },
         {
           "Name": "Content-Type",
@@ -10740,11 +11217,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc=\""
+          "Value": "\"SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
+          "Value": "Tue, 10 Nov 2026 05:35:56 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10762,7 +11239,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "6utv3rmado"
+          "Value": "n2h6e4lkj6"
         },
         {
           "Name": "label",
@@ -10770,144 +11247,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc="
-        }
-      ]
-    },
-    {
-      "Route": "upload8x8/index.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-6utv3rmado.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000942507069"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1060"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY="
-        }
-      ]
-    },
-    {
-      "Route": "upload8x8/index.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\upload8x8\\index.html",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2474"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-MkhmnjjWZ1fRNurO+/5kchgYFWi26RxYX3FhCFKX9AY="
-        }
-      ]
-    },
-    {
-      "Route": "upload8x8/index.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\59yx7tpblw-6utv3rmado.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1060"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:01:15 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-U1c3JcBMtpgQe/Il3rLUU86sKTVMnoHiRU/fMpyN1cc="
+          "Value": "sha256-SPeO94OhHneW9ki9aqpPsLE7/WNtXaPZ9SHkicxY/ZY="
         }
       ]
     },
@@ -10930,11 +11270,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI=\""
+          "Value": "\"mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 27 Jul 2026 22:44:59 GMT"
+          "Value": "Tue, 10 Nov 2026 05:49:00 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10944,12 +11284,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI="
+          "Value": "sha256-mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM="
         }
       ]
     },
     {
-      "Route": "uploadross/firmware.px1tfg7h0a.bin",
+      "Route": "uploadross/firmware.zxacmndkak.bin",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\firmware.bin",
       "Selectors": [],
       "ResponseHeaders": [
@@ -10967,11 +11307,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI=\""
+          "Value": "\"mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 27 Jul 2026 22:44:59 GMT"
+          "Value": "Tue, 10 Nov 2026 05:49:00 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10981,7 +11321,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "px1tfg7h0a"
+          "Value": "zxacmndkak"
         },
         {
           "Name": "label",
@@ -10989,18 +11329,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-8/HsLGBMLFO8CX8/8n8xdO2TQmAIdcyV/3EVYkqX1ZI="
+          "Value": "sha256-mdtDR/8J0xXijUNRyD+BkNmLUHdKKTIBZE5zlDxfgcM="
         }
       ]
     },
     {
-      "Route": "uploadross/index.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-r02ndpx42s.gz",
+      "Route": "uploadross/index.4lwgbownlr.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-4lwgbownlr.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000934579439"
+          "Quality": "0.000945179584"
         }
       ],
       "ResponseHeaders": [
@@ -11010,19 +11350,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1069"
+          "Value": "1057"
         },
         {
           "Name": "ETag",
-          "Value": "\"6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8=\""
+          "Value": "\"aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -11038,18 +11378,26 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=\""
+          "Value": "W/\"+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=\""
         }
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "4lwgbownlr"
+        },
+        {
+          "Name": "label",
+          "Value": "uploadross/index.html"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw="
+          "Value": "sha256-+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU="
         }
       ]
     },
     {
-      "Route": "uploadross/index.html",
+      "Route": "uploadross/index.4lwgbownlr.html",
       "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\index.html",
       "Selectors": [],
       "ResponseHeaders": [
@@ -11059,7 +11407,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2508"
+          "Value": "2490"
         },
         {
           "Name": "Content-Type",
@@ -11067,121 +11415,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=\""
+          "Value": "\"+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw="
-        }
-      ]
-    },
-    {
-      "Route": "uploadross/index.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-r02ndpx42s.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1069"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8="
-        }
-      ]
-    },
-    {
-      "Route": "uploadross/index.r02ndpx42s.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-r02ndpx42s.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000934579439"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1069"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
         },
         {
           "Name": "Cache-Control",
           "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "r02ndpx42s"
+          "Value": "4lwgbownlr"
         },
         {
           "Name": "label",
@@ -11189,13 +11437,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw="
+          "Value": "sha256-+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU="
         }
       ]
     },
     {
-      "Route": "uploadross/index.r02ndpx42s.html",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\index.html",
+      "Route": "uploadross/index.4lwgbownlr.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-4lwgbownlr.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -11204,7 +11452,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2508"
+          "Value": "1057"
         },
         {
           "Name": "Content-Type",
@@ -11212,56 +11460,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw=\""
+          "Value": "\"aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "r02ndpx42s"
-        },
-        {
-          "Name": "label",
-          "Value": "uploadross/index.html"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-BVX8y9PMipnNFsM9rB7l6putkJ0TZaZhVjHuHPNvmQw="
-        }
-      ]
-    },
-    {
-      "Route": "uploadross/index.r02ndpx42s.html.gz",
-      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-r02ndpx42s.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1069"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/html"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Sep 2026 22:00:43 GMT"
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -11279,7 +11482,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "r02ndpx42s"
+          "Value": "4lwgbownlr"
         },
         {
           "Name": "label",
@@ -11287,7 +11490,144 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-6aOiQ8EROLHYbjgDaUyXflg0pAWDIPv+U12f78TUGb8="
+          "Value": "sha256-aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA="
+        }
+      ]
+    },
+    {
+      "Route": "uploadross/index.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-4lwgbownlr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000945179584"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1057"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU="
+        }
+      ]
+    },
+    {
+      "Route": "uploadross/index.html",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\wwwroot\\uploadross\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2490"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+BOAv576gZ9+m3APDcVPZumosznv9DQFkQrbxWn+PFU="
+        }
+      ]
+    },
+    {
+      "Route": "uploadross/index.html.gz",
+      "AssetFile": "C:\\Users\\tj\\Desktop\\Github Repos\\IceburgV2\\obj\\Release\\net9.0\\win-x64\\compressed\\ud07xljrv0-4lwgbownlr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1057"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Nov 2026 05:50:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aIIEMASoPRARRzszxH1mnCVYNxUZiwlby9Mw4Mvi7pA="
         }
       ]
     },

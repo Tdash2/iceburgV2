@@ -141,7 +141,7 @@ public sealed class AquastreamsPlayback
             {
                 throw new InvalidOperationException("Invalid JSON response from Magewell.", ex);
             }
-            Console.WriteLine(doc.ToString);
+            
             // Check that the response contains a valid "modes" array
             if (Property(doc.RootElement, "volume") is JsonElement arr &&
                 arr.ValueKind == JsonValueKind.String &&

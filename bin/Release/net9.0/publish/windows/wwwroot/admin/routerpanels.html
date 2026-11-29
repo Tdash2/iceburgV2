@@ -74,7 +74,6 @@
             border-radius: 6px;
             padding: 9px 12px;
             cursor: pointer;
-           
         }
 
         .primary {
@@ -139,7 +138,6 @@
         /* TOOLBAR */
         .toolbar {
             background: var(--panel);
-          
             padding: 12px;
             display: flex;
             gap: 10px;
@@ -209,7 +207,6 @@
         .workspace {
             background: var(--panel);
             border: 1px solid var(--line);
-           
             flex: 1;
             min-height: 0;
             display: flex;
@@ -240,6 +237,107 @@
             border-radius: 5px;
             overflow: hidden;
         }
+
+
+        /* BIAMP TESIRA CANVAS ELEMENTS */
+        .panel-button.biamp-meter,
+        .panel-button.biamp-fader,
+        .panel-button.biamp-button {
+            flex-direction: column;
+            justify-content: center;
+            padding: 2px 6px;
+            border-color: #fff;
+            background: #1d2b36;
+        }
+
+        .biamp-kind {
+            font-size: 10px;
+            letter-spacing: .08em;
+            opacity: .75;
+            text-transform: uppercase;
+        }
+
+        .biamp-reading {
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .panel-button.biamp-meter,
+        .panel-button.biamp-fader {
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 6px;
+            padding: 8px 6px;
+        }
+
+        .biamp-meter-track {
+            position: relative;
+            width: 16px;
+            flex: 1;
+            min-height: 50px;
+            border-radius: 8px;
+            background: #101820;
+            overflow: hidden;
+            border: 1px solid #42515e;
+            width: 100%;
+        }
+
+        .biamp-meter-fill {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 0%;
+            background: #42b983;
+            transition: height .15s linear;
+        }
+
+        .biamp-state {
+            font-size: 11px;
+            color: #b9c7d2;
+        }
+
+        .biamp-live-fader {
+            width: 70%;
+            min-height: 70px;
+            flex: 1;
+            writing-mode: vertical-lr;
+            direction: rtl;
+            accent-color: #399cff;
+            cursor: pointer;
+            padding: 0;
+            touch-action: none;
+            align-self: center;
+        }
+
+        .panel-button.biamp-fader .biamp-reading,
+        .panel-button.biamp-meter .biamp-reading {
+            font-size: 16px;
+        }
+
+        .panel-button.biamp-button {
+            background: #254d6b;
+        }
+
+            .panel-button.biamp-button.active {
+                background: #176b49 !important;
+                border-color: #65d6a2;
+            }
+
+        .panel-button.biamp-offline {
+            border-color: #d66b72;
+        }
+
+        .biamp-inspector {
+            border-top: 1px solid var(--line);
+            margin-top: 12px;
+            padding-top: 12px;
+        }
+
+            .biamp-inspector .field {
+                margin-bottom: 9px;
+            }
 
         /* PANEL BUTTONS */
         .panel-button {
@@ -311,7 +409,6 @@
         /* INSPECTOR */
         .inspector {
             background: var(--panel);
-       
             padding: 15px;
             position: relative;
             height: 100%;
@@ -360,7 +457,6 @@
             align-items: end;
             padding: 9px;
             background: #373737;
-            
         }
 
             .route-row label {
@@ -505,18 +601,23 @@
                 grid-template-columns: 1fr 1fr;
             }
         }
-
     </style>
 </head>
 <body>
     <div class="shell">
         <div class="top">
             <h1>Virtual Router Panels</h1>
-            <select id="panelSelect" class="panel-select" aria-label="Select panel"></select><button id="newPanel">+ New Panel</button><button id="renamePanel">
+            <select id="panelSelect" class="panel-select" aria-label="Select panel">
+            </select><button id="newPanel">+ New Panel</button>
+            <button id="renamePanel">
                 Rename
-            </button><button id="deletePanel" class="danger">
+            </button>
+            <button id="duplicatePanel" class="primary">Duplicate Panel</button>
+
+            <button id="deletePanel" class="danger">
                 Delete Panel
-            </button><button id="save" class="primary">Save Now</button><button id="mode" class="run">
+            </button>
+            <button id="save" class="primary">Save Now</button><button id="mode" class="run">
                 Run Panel
             </button><span id="status" class="status">Loading…</span>
         </div>
@@ -591,6 +692,11 @@
                             <option value="destination">Destination button</option>
                             <option value="route">Salvo</option>
                             <option value="navigation">Navigation Button</option>
+                            <optgroup label="Biamp Tesira elements">
+                                <option value="biamp-meter">Biamp Meter</option>
+                                <option value="biamp-fader">Biamp Fader</option>
+                                <option value="biamp-button">Biamp Button</option>
+                            </optgroup>
                         </select>
                     </div>
                     <div class="two">
@@ -638,6 +744,64 @@
 
                         </div>
                     </div>
+                    <div id="biampFields" class="biamp-inspector hidden">
+                        <div class="field">
+                            <label for="biampDevice">Biamp Tesira DSP (ICEBURG Type 15)</label>
+                            <select id="biampDevice"><option value="">Loading Tesira devices…</option></select>
+                        </div>
+                        <div class="two">
+                            <div class="field">
+                                <label for="biampInstance">Block instance</label>
+                                <input id="biampInstance" type="text" placeholder="e.g. level1" />
+                            </div>
+                            <div class="field">
+                                <label for="biampAttribute">Attribute</label>
+                                <input id="biampAttribute" type="text" placeholder="e.g. level" />
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="biampChannel">Channel (optional)</label>
+                            <input id="biampChannel" type="number" min="0" placeholder="Leave blank for block attribute" />
+                        </div>
+                        <div class="two" id="biampRangeFields">
+                            <div class="field">
+                                <label for="biampMin">Minimum</label>
+                                <input id="biampMin" type="number" step="any" />
+                            </div>
+                            <div class="field">
+                                <label for="biampMax">Maximum</label>
+                                <input id="biampMax" type="number" step="any" />
+                            </div>
+                        </div>
+                        <div class="two" id="biampFaderFields">
+                            <div class="field">
+                                <label for="biampStep">Fader step</label>
+                                <input id="biampStep" type="number" min="0.001" step="any" />
+                            </div>
+                            <div class="field">
+                                <label for="biampUnit">Units</label>
+                                <input id="biampUnit" type="text" placeholder="dB" />
+                            </div>
+                        </div>
+                        <div class="field" id="biampButtonActionField">
+                            <label for="biampButtonAction">Button action</label>
+                            <select id="biampButtonAction">
+                                <option value="toggle">Toggle attribute</option>
+                                <option value="set">Set value</option>
+                            </select>
+                        </div>
+                        <div class="two" id="biampButtonValues">
+                            <div class="field">
+                                <label for="biampOnValue">On / set value</label>
+                                <input id="biampOnValue" type="text" value="true" />
+                            </div>
+                            <div class="field">
+                                <label for="biampOffValue">Off value</label>
+                                <input id="biampOffValue" type="text" value="false" />
+                            </div>
+                        </div>
+                        <div class="hint">Use the exact Tesira block instance and TTP attribute names configured in the DSP.</div>
+                    </div>
                     <div class="two">
                         <div class="field">
                             <label for="buttonColor">Button color</label><input id="buttonColor" type="color" value="#285c83" />
@@ -650,7 +814,7 @@
                     <button id="deleteButton" class="danger">Delete Button</button>
                 </div>
                 <hr />
-               
+
             </aside>
         </div>
     </div>
@@ -665,6 +829,9 @@
             drag = null,
             runMode = false,
             devices = [],
+            biampDevices = [],
+            biampValues = {},
+            biampPolling = false,
             labelCache = {},
             activeDestinationRouter = null,
             activeDestinationOutput = null,
@@ -991,6 +1158,573 @@
             markChanged();
         }
 
+
+        function isBiampElement(b) {
+            return !!b && ["biamp-meter", "biamp-fader", "biamp-button"].includes(b.kind);
+        }
+
+        function addBiampElement(kind) {
+            const p = panel();
+            if (!p) return;
+            const d = biampDevices[0];
+            const id = deviceId(d);
+            const size = kind === "biamp-meter" ? { width: 90, height: 230 } :
+                kind === "biamp-fader" ? { width: 90, height: 230 } :
+                    { width: 150, height: 70 };
+            const pos = findAvailablePosition(p, size.width, size.height);
+            const b = {
+                id: uid(), kind, type: "biamp",
+                label: kind === "biamp-meter" ? "Signal Meter" :
+                    kind === "biamp-fader" ? "Level" : "DSP Button",
+                x: pos.x, y: pos.y, width: size.width, height: size.height,
+                color: "#1d2b36", textColor: "#ffffff",
+                deviceId: id, instance: "", attribute: kind === "biamp-meter" ? "level" :
+                    kind === "biamp-fader" ? "level" : "mute",
+                channel: null, min: kind === "biamp-meter" ? -100 : -100,
+                max: kind === "biamp-meter" ? 0 : 12, step: 0.5, unit: "dB",
+                rateMs: 500, command: "toggle", onValue: "true", offValue: "false",
+                buttonAction: "toggle", currentValue: null
+            };
+            p.buttons.push(b);
+            setSelection(new Set([b.id]), b.id);
+            markChanged();
+            render();
+        }
+
+        function fillBiampDeviceSelect(current) {
+            const select = $("biampDevice");
+            if (!select) return;
+            select.innerHTML = "";
+            if (!biampDevices.length) {
+                select.add(new Option("No Tesira devices found (ICEBURG Type 15)", ""));
+                return;
+            }
+            biampDevices.forEach(d => select.add(new Option(`${deviceNameValue(d)} (Tesira)`, deviceId(d))));
+            select.value = current || "";
+            if (!select.value) select.selectedIndex = 0;
+        }
+
+        // Display all numeric Biamp readings with exactly one decimal place.
+        // The actual values used for DSP communication remain unrounded.
+        function formatBiampNumber(value) {
+            const number = Number(value);
+            return Number.isFinite(number) ? number.toFixed(1) : String(value ?? "");
+        }
+
+        function formatBiampReading(value, unit = "") {
+            const formatted = formatBiampNumber(value);
+            return unit ? `${formatted} ${unit}` : formatted;
+        }
+
+        function parseTesiraValue(response) {
+            if (response === null || response === undefined) return null;
+
+            const text = String(response).trim();
+
+            // Tesira often returns: +OK "value":true
+            const valueMatch = text.match(
+                /["']?value["']?\s*:\s*(true|false|null|-?\d+(?:\.\d+)?)/i
+            );
+
+            if (valueMatch) {
+                const raw = valueMatch[1].toLowerCase();
+
+                if (raw === "true") return true;
+                if (raw === "false") return false;
+                if (raw === "null") return null;
+
+                return Number(raw);
+            }
+
+            // Handle a plain Boolean response too.
+            if (/^(?:\+OK\s*)?true$/i.test(text)) return true;
+            if (/^(?:\+OK\s*)?false$/i.test(text)) return false;
+
+            // Handle a plain numeric response.
+            const numericText = text.replace(/^\+OK\s*/i, "").trim();
+
+            if (/^-?\d+(?:\.\d+)?$/.test(numericText)) {
+                return Number(numericText);
+            }
+
+            console.warn("Could not parse Tesira value:", text);
+            return null;
+        }
+
+
+        async function biampGetValue(b) {
+            if (!b.deviceId || !b.instance || !b.attribute) return null;
+
+            const query = new URLSearchParams({
+                instance: b.instance,
+                attribute: b.attribute
+            });
+
+            if (b.channel !== null && b.channel !== undefined && b.channel !== "") {
+                query.set("channel", b.channel);
+            }
+
+            const r = await fetch(
+                `/api/biamp/${encodeURIComponent(b.deviceId)}/value?${query}`,
+                { cache: "no-store" }
+            );
+
+            const result = await readJsonResponse(r);
+
+            if (!r.ok || result.success === false || result.ok === false) {
+                throw Error(result.error || `HTTP ${r.status}`);
+            }
+
+            // Use the already-parsed backend value first.
+            // Do not use a truthiness check: false and 0 are valid values.
+            if (typeof result.value === "boolean") {
+                return result.value;
+            }
+
+            if (typeof result.value === "number" && Number.isFinite(result.value)) {
+                return result.value;
+            }
+
+            // Fallback: parse the raw Tesira response.
+            const parsed = parseTesiraValue(result.response);
+
+            if (parsed !== null) {
+                return parsed;
+            }
+
+            throw Error(result.error || "Tesira returned no usable value.");
+        }
+
+
+        async function biampSetValue(b, value) {
+            const r = await fetch(`/api/biamp/${encodeURIComponent(b.deviceId)}/set`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    instance: b.instance, attribute: b.attribute,
+                    value: String(value),
+                    channel: b.channel === "" ? null : b.channel
+                })
+            });
+            const result = await readJsonResponse(r);
+            if (!r.ok || result.success === false || result.ok === false)
+                throw Error(result.error || `HTTP ${r.status}`);
+            return result;
+        }
+
+        async function biampToggle(b) {
+            const r = await fetch(`/api/biamp/${encodeURIComponent(b.deviceId)}/toggle`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    instance: b.instance, attribute: b.attribute,
+                    channel: b.channel === "" ? null : b.channel
+                })
+            });
+            const result = await readJsonResponse(r);
+            if (!r.ok || result.success === false || result.ok === false)
+                throw Error(result.error || `HTTP ${r.status}`);
+            return result;
+        }
+
+        function renderBiampElement(el, b) {
+            el.classList.add(b.kind);
+            const label = document.createElement("div");
+            label.className = "biamp-kind";
+            label.textContent = b.label || "";
+            el.append(label);
+
+            if (b.kind === "biamp-meter") {
+                const value = document.createElement("div");
+                value.className = "biamp-reading";
+                value.dataset.role = "reading";
+                value.textContent = biampValues[b.id]?.display ?? "—";
+                const track = document.createElement("div");
+                track.className = "biamp-meter-track";
+                const fill = document.createElement("div");
+                fill.className = "biamp-meter-fill";
+                fill.dataset.role = "meter-fill";
+                fill.style.height = `${biampValues[b.id]?.percent ?? 0}%`;
+                track.append(fill);
+                const state = document.createElement("div");
+
+                el.append(track, value, state);
+
+            }
+            else if (b.kind === "biamp-fader") {
+                const valueEl = document.createElement("div");
+                valueEl.className = "biamp-reading";
+                valueEl.dataset.role = "reading";
+                valueEl.textContent =
+                    biampValues[b.id]?.display ?? formatBiampReading(b.min ?? -100, b.unit || "");
+
+                const slider = document.createElement("input");
+                slider.type = "range";
+                slider.className = "biamp-live-fader";
+                slider.min = b.min ?? -100;
+                slider.max = b.max ?? 12;
+                slider.step = b.step ?? 0.5;
+                slider.value = biampValues[b.id]?.value ?? b.min ?? -100;
+                slider.disabled = !runMode;
+
+                if (runMode) {
+                    slider.addEventListener("pointerdown", e => {
+                        e.stopPropagation();
+                        slider.dataset.dragging = "true";
+                    });
+
+                    slider.addEventListener("pointerup", e => {
+                        e.stopPropagation();
+                    });
+
+                    slider.addEventListener("pointercancel", () => {
+                        slider.dataset.dragging = "false";
+                    });
+
+                    slider.addEventListener("click", e => e.stopPropagation());
+                }
+
+                // Update the displayed value immediately while dragging.
+                slider.addEventListener("input", () => {
+                    const nextValue = Number(slider.value);
+                    valueEl.textContent = formatBiampReading(nextValue, b.unit || "");
+                });
+
+                // Send the final value to Tesira when the fader is released.
+                slider.addEventListener("change", async (e) => {
+                    e.stopPropagation();
+
+                    const nextValue = Number(slider.value);
+
+                    try {
+                        await biampSetValue(b, nextValue);
+
+                        biampValues[b.id] = {
+                            value: nextValue,
+                            display: formatBiampReading(nextValue, b.unit || "")
+                        };
+
+                        valueEl.textContent = formatBiampReading(nextValue, b.unit || "");
+
+                    } catch (err) {
+                        status(`Fader update failed: ${err.message}`);
+                    } finally {
+                        slider.dataset.dragging = "false";
+                    }
+                });
+
+                el.append(valueEl, slider);
+            }
+            else {
+                const state = document.createElement("div");
+                state.className = "biamp-state";
+                state.dataset.role = "dsp-status";
+
+                const current = biampValues[b.id];
+
+                if (current?.error) {
+                    state.textContent = "OFFLINE";
+                    el.classList.add("biamp-offline");
+                } else if (current?.value === true) {
+                    state.textContent = "ON";
+                    el.classList.add("active");
+                } else if (current?.value === false) {
+                    state.textContent = "OFF";
+                    el.classList.remove("active");
+                } else {
+                    state.textContent = "WAITING";
+                }
+
+                el.append(state);
+            }
+        }
+
+        async function executeBiampElement(b, el) {
+            if (!b.deviceId || !b.instance || !b.attribute) {
+                status("Configure the Tesira device, block instance, and attribute first.");
+                return;
+            }
+
+            try {
+                if (b.kind !== "biamp-button") return;
+
+                if (b.buttonAction === "set") {
+                    const current = biampValues[b.id]?.value;
+
+                    const next = current === true
+                        ? b.offValue
+                        : b.onValue;
+
+                    await biampSetValue(b, next);
+                } else {
+                    await biampToggle(b);
+                }
+
+                // Read the actual state back from Tesira.
+                const actual = await biampGetValue(b);
+
+                if (typeof actual !== "boolean") {
+                    throw Error("Tesira command was sent, but Boolean state could not be verified.");
+                }
+
+                updateBiampValue(b, actual);
+                refreshBiampElementUI(b);
+
+                status(`${b.label}: DSP status ${actual ? "ON" : "OFF"}.`);
+
+            } catch (e) {
+                biampValues[b.id] = {
+                    ...(biampValues[b.id] || {}),
+                    error: e.message
+                };
+
+                refreshBiampElementUI(b);
+                status(`Biamp command failed: ${e.message}`);
+            }
+        }
+
+
+
+        function updateBiampValue(b, value) {
+            if (typeof value === "boolean") {
+                biampValues[b.id] = {
+                    value,
+                    active: value,
+                    display: value ? "ON" : "OFF",
+                    error: null
+                };
+                return;
+            }
+
+            if (typeof value === "number" && Number.isFinite(value)) {
+                const min = Number(b.min ?? -100);
+                const max = Number(b.max ?? 12);
+                const percent = max > min
+                    ? Math.max(0, Math.min(100, ((value - min) / (max - min)) * 100))
+                    : 0;
+
+                biampValues[b.id] = {
+                    value,
+                    percent,
+                    active: false,
+                    display: formatBiampReading(value, b.unit || ""),
+                    error: null
+                };
+                return;
+            }
+
+            biampValues[b.id] = {
+                value: null,
+                active: false,
+                display: "WAITING",
+                error: "No valid value received"
+            };
+        }
+
+        function refreshBiampElementUI(b) {
+            const el = [...$("canvas").querySelectorAll("[data-id]")]
+                .find(item => item.dataset.id === b.id);
+
+            if (!el) return;
+
+            const current = biampValues[b.id];
+
+            const dspStatus = el.querySelector('[data-role="dsp-status"]');
+
+            if (b.kind === "biamp-button" && dspStatus) {
+                el.classList.toggle("active", current?.value === true);
+                el.classList.toggle("biamp-offline", !!current?.error);
+
+                dspStatus.textContent = current?.error
+                    ? "OFFLINE"
+                    : current?.value === true
+                        ? "ON"
+                        : current?.value === false
+                            ? "OFF"
+                            : "WAITING";
+            }
+
+            const reading = el.querySelector('[data-role="reading"]');
+
+            if (reading && current?.display) {
+                reading.textContent = current.display;
+            }
+
+            const fill = el.querySelector(".biamp-meter-fill");
+
+            if (fill) {
+                fill.style.height = `${current?.percent ?? 0}%`;
+            }
+
+            const slider = el.querySelector(".biamp-live-fader");
+
+            if (
+                slider &&
+                slider.dataset.dragging !== "true" &&
+                document.activeElement !== slider &&
+                current?.value !== null &&
+                current?.value !== undefined
+            ) {
+                slider.value = current.value;
+            }
+        }
+
+
+
+        async function pollBiampValues() {
+            if (biampPolling || !runMode) return;
+
+            const p = panel();
+
+            const items = (p?.buttons || []).filter(b =>
+                isBiampElement(b) &&
+                b.deviceId &&
+                b.instance &&
+                b.attribute
+            );
+
+            if (!items.length) return;
+
+            biampPolling = true;
+
+            try {
+                await Promise.all(items.map(async b => {
+                    try {
+                        updateBiampValue(b, await biampGetValue(b));
+                    } catch (e) {
+                        biampValues[b.id] = {
+                            ...(biampValues[b.id] || {}),
+                            value: null,
+                            error: "Offline: " + e.message
+                        };
+                    }
+                }));
+
+                if (!runMode) return;
+
+                // Update existing elements without rebuilding the canvas.
+                // This prevents the fader from being interrupted by polling.
+                items.forEach(b => {
+                    const el = $("canvas").querySelector(
+                        `[data-id="${b.id}"]`
+                    );
+
+                    if (!el) return;
+
+                    // Declare current BEFORE using it.
+                    const current = biampValues[b.id];
+
+                    const reading = el.querySelector(
+                        '[data-role="reading"]'
+                    );
+
+                    const slider = el.querySelector(
+                        ".biamp-live-fader"
+                    );
+
+                    const fill = el.querySelector(
+                        ".biamp-meter-fill"
+                    );
+
+                    const dspStatus = el.querySelector(
+                        '[data-role="dsp-status"]'
+                    );
+
+                    if (dspStatus && b.kind === "biamp-button") {
+                        el.classList.toggle(
+                            "active",
+                            current?.value === true
+                        );
+
+                        el.classList.toggle(
+                            "biamp-offline",
+                            !!current?.error
+                        );
+
+                        dspStatus.textContent = current?.error
+                            ? "OFFLINE"
+                            : current?.value === true
+                                ? "ON"
+                                : current?.value === false
+                                    ? "OFF"
+                                    : "WAITING";
+                    }
+
+                    if (reading && current?.display) {
+                        reading.textContent = current.display;
+                    }
+
+                    if (fill) {
+                        fill.style.height = `${current?.percent ?? 0}%`;
+                    }
+
+                    // Never change the slider position while the user is dragging it.
+                    if (
+                        slider &&
+                        slider.dataset.dragging !== "true" &&
+                        document.activeElement !== slider &&
+                        current?.value !== undefined &&
+                        current?.value !== null
+                    ) {
+                        slider.value = current.value;
+                    }
+                });
+
+            } finally {
+                biampPolling = false;
+            }
+        }
+
+        function updateBiampInspector(b) {
+            const active = isBiampElement(b);
+            // This function owns only the Biamp-specific inspector section.
+            // Router and Navigation fields are controlled exclusively by updateTypeFields().
+            $("biampFields").classList.toggle("hidden", !active);
+            if (!active) return;
+            fillBiampDeviceSelect(b.deviceId);
+            $("biampInstance").value = b.instance || "";
+            $("biampAttribute").value = b.attribute || "";
+            $("biampChannel").value = b.channel ?? "";
+            $("biampMin").value = b.min ?? -100;
+            $("biampMax").value = b.max ?? 12;
+            $("biampStep").value = b.step ?? 0.5;
+            $("biampUnit").value = b.unit || "dB";
+            $("biampButtonAction").value = b.buttonAction || "toggle";
+            $("biampOnValue").value = b.onValue ?? "true";
+            $("biampOffValue").value = b.offValue ?? "false";
+            const isButton = b.kind === "biamp-button";
+            $("biampButtonActionField").classList.toggle("hidden", !isButton);
+            $("biampButtonValues").classList.toggle("hidden", !isButton || b.buttonAction !== "set");
+            $("biampRangeFields").classList.toggle("hidden", isButton);
+            $("biampFaderFields").classList.toggle("hidden", isButton);
+        }
+
+        function bindBiampInspector() {
+            const fields = {
+                biampDevice: ["deviceId", v => v],
+                biampInstance: ["instance", v => v],
+                biampAttribute: ["attribute", v => v],
+                biampChannel: ["channel", v => v === "" ? null : Number(v)],
+                biampMin: ["min", Number],
+                biampMax: ["max", Number],
+                biampStep: ["step", Number],
+                biampUnit: ["unit", v => v],
+                biampButtonAction: ["buttonAction", v => v],
+                biampOnValue: ["onValue", v => v],
+                biampOffValue: ["offValue", v => v]
+            };
+            Object.entries(fields).forEach(([id, [key, convert]]) => {
+                $(id).onchange = e => {
+                    const b = button();
+                    if (!isBiampElement(b)) return;
+                    b[key] = convert(e.target.value);
+                    markChanged();
+                    if (id === "biampButtonAction") updateBiampInspector(b);
+                    render();
+                };
+            });
+        }
+
         function render() {
             ensurePanel();
 
@@ -1035,9 +1769,13 @@
                     color: b.textColor || "#fff"
                 });
 
-                el.textContent = b.label || "Button";
+                if (isBiampElement(b)) {
+                    renderBiampElement(el, b);
+                } else {
+                    el.textContent = b.label || "Button";
+                }
                 el.title = runMode
-                    ? buttonDescription(b)
+                    ? (isBiampElement(b) ? `${b.label || "Biamp"} · ${b.instance || "Unassigned block"}.${b.attribute || "Unassigned attribute"}` : buttonDescription(b))
                     : "Select to edit";
 
                 el.dataset.type = b.type || "route";
@@ -1076,7 +1814,9 @@
                     }
 
                     el.addEventListener("click", () => {
-                        if (!disabled) executePanelButton(b, el);
+                        if (disabled) return;
+                        if (isBiampElement(b)) executeBiampElement(b, el);
+                        else executePanelButton(b, el);
                     });
                 } else {
                     el.addEventListener("pointerdown", startDrag);
@@ -1106,6 +1846,7 @@
 
             $("noSelection").hidden = !!b;
             $("properties").hidden = !b;
+            $("biampFields").classList.toggle("hidden", !isBiampElement(b));
             $("properties").classList.toggle("hidden", runMode);
             $("designToolbar").classList.toggle("hidden", runMode);
             $("runNote").classList.toggle("hidden", !runMode);
@@ -1123,7 +1864,7 @@
 
             if (b) {
                 $("buttonLabel").value = b.label || "";
-                $("buttonType").value = b.type || "route";
+                $("buttonType").value = isBiampElement(b) ? b.kind : (b.type || "route");
                 $("buttonX").value = b.x;
                 $("buttonY").value = b.y;
                 $("buttonW").value = b.width;
@@ -1136,6 +1877,7 @@
                 renderMultiRouteEditor(b);
                 updateTypeFields(b);
                 populateNavigationPanels(b);
+                updateBiampInspector(b);
 
                 $("routeStatus").textContent = "";
                 $("routeStatus").className = "route-status";
@@ -1143,32 +1885,59 @@
         }
 
         function updateTypeFields(b) {
+            const biamp = isBiampElement(b);
             const type = b.type || "route";
 
-            $("singleRouteFields").classList.toggle(
-                "hidden",
-                type === "route" || type === "navigation"
-            );
+            $("singleRouteFields").classList.toggle("hidden", biamp || type === "route" || type === "navigation");
+            $("multiRouteFields").classList.toggle("hidden", biamp || type !== "route");
+            $("navigationFields").classList.toggle("hidden", biamp || type !== "navigation");
+            $("inputField").classList.toggle("hidden", biamp || type === "destination");
+            $("outputField").classList.toggle("hidden", biamp || type === "source");
+            $("biampFields").classList.toggle("hidden", !biamp);
+        }
 
-            $("multiRouteFields").classList.toggle(
-                "hidden",
-                type !== "route"
-            );
-
-            $("navigationFields").classList.toggle(
-                "hidden",
-                type !== "navigation"
-            );
-
-            $("inputField").classList.toggle(
-                "hidden",
-                type === "destination"
-            );
-
-            $("outputField").classList.toggle(
-                "hidden",
-                type === "source"
-            );
+        function changeElementType(b, selectedType) {
+            if (selectedType.startsWith("biamp-")) {
+                if (!isBiampElement(b)) {
+                    const defaults = {
+                        deviceId: deviceId(biampDevices[0]) || "",
+                        instance: "", attribute: "level", channel: null,
+                        min: -100, max: 12, step: 0.5, unit: "dB",
+                        rateMs: 500, command: "toggle", onValue: "true",
+                        offValue: "false", buttonAction: "toggle", currentValue: null
+                    };
+                    Object.assign(b, defaults);
+                }
+                b.kind = selectedType;
+                b.type = "biamp";
+                if (selectedType === "biamp-meter") {
+                    b.label = b.label === "New Route" ? "Signal Meter" : b.label;
+                    b.width = 90; b.height = 230;
+                    b.attribute = b.attribute || "level";
+                } else if (selectedType === "biamp-fader") {
+                    b.label = b.label === "New Route" ? "Level" : b.label;
+                    b.width = 90; b.height = 230;
+                    b.attribute = b.attribute || "level";
+                } else {
+                    b.label = b.label === "New Route" ? "DSP Button" : b.label;
+                    b.width = 150; b.height = 70;
+                    b.attribute = b.attribute || "mute";
+                }
+            } else {
+                if (isBiampElement(b)) {
+                    b.kind = undefined;
+                    b.type = selectedType;
+                    b.label = b.label === "Signal Meter" || b.label === "Level" || b.label === "DSP Button" ? "New Button" : b.label;
+                    b.deviceId = deviceId(devices[0]) || "";
+                    b.input = 0; b.output = 0;
+                    if (selectedType === "route") b.routes = [{ deviceId: b.deviceId, input: 0, output: 0 }];
+                } else {
+                    b.type = selectedType;
+                }
+            }
+            const p = panel();
+            b.x = clamp(b.x, 0, Math.max(0, p.width - b.width));
+            b.y = clamp(b.y, 0, Math.max(0, p.height - b.height));
         }
 
         function populateNavigationPanels(b) {
@@ -1350,6 +2119,11 @@
             );
         }
 
+        function isBiampDevice(d) {
+            const type = String(d?.Type ?? d?.type ?? d?.DeviceType ?? d?.deviceType ?? "").trim().toLowerCase();
+            return type === "15" || type === "biamp" || type === "biamp tesira" || type === "tesira";
+        }
+
         function isVideohubDevice(d) {
             const type = String(
                 d?.Type ?? d?.type ?? d?.DeviceType ?? d?.deviceType ?? ""
@@ -1430,14 +2204,23 @@
         function usedRouterIds() {
             const ids = new Set();
             const p = panel();
-
             if (!p) return [];
 
-            (p.buttons || []).forEach((b) => {
-                if (b.deviceId) ids.add(String(b.deviceId));
+            // `devices` is already filtered by loadDevices() to Videohub/router
+            // devices (Iceburg Type 1). Older saved buttons do not always carry
+            // their own deviceType property, so determine router IDs from this
+            // authoritative device list instead of relying on button metadata.
+            const routerIds = new Set(devices.map(d => String(deviceId(d))).filter(Boolean));
 
-                (Array.isArray(b.routes) ? b.routes : []).forEach((r) => {
-                    if (r.deviceId) ids.add(String(r.deviceId));
+            (p.buttons || []).forEach((b) => {
+                if (b.deviceId && routerIds.has(String(b.deviceId))) {
+                    ids.add(String(b.deviceId));
+                }
+
+                (Array.isArray(b.routes) ? b.routes : []).forEach((route) => {
+                    if (route.deviceId && routerIds.has(String(route.deviceId))) {
+                        ids.add(String(route.deviceId));
+                    }
                 });
             });
 
@@ -1497,6 +2280,8 @@
                 devices = list.filter(
                     (d) => d && deviceId(d) && isVideohubDevice(d)
                 );
+                biampDevices = list.filter((d) => d && deviceId(d) && isBiampDevice(d));
+                fillBiampDeviceSelect(button()?.deviceId);
 
                 $("routeDevice").innerHTML = "";
 
@@ -1649,6 +2434,40 @@
             await refreshUsedRouterNames();
             pollRouterRoutes();
         };
+        $("duplicatePanel").onclick = () => {
+            const original = panel();
+
+            if (!original) return;
+
+            // Deep-copy the entire panel
+            const duplicate = JSON.parse(JSON.stringify(original));
+
+            // Give the duplicated panel a unique ID
+            duplicate.id = uid();
+
+            // Give it a new name
+            duplicate.name = original.name + " (Copy)";
+
+            // Give every button a new unique ID
+            duplicate.buttons.forEach(b => {
+                b.id = uid();
+            });
+
+            // Add the duplicated panel
+            data.panels.push(duplicate);
+
+            // Switch to the duplicated panel
+            activePanelId = duplicate.id;
+
+            // Clear previous selections
+            clearSelection();
+
+            // Save and refresh
+            markChanged();
+            render();
+
+            status("Panel duplicated successfully.");
+        };
 
         $("newPanel").onclick = () => {
             const p = {
@@ -1710,14 +2529,16 @@
             const p = panel();
             const id = deviceId(devices[0]) || "";
 
+            const size = { width: 140, height: 60 };
+            const pos = findAvailablePosition(p, size.width, size.height);
             const b = {
                 id: uid(),
                 type: "route",
                 label: "New Route",
-                x: 20,
-                y: 20,
-                width: 140,
-                height: 60,
+                x: pos.x,
+                y: pos.y,
+                width: size.width,
+                height: size.height,
                 color: "#2c2c2c",
                 textColor: "#ffffff",
                 deviceId: id,
@@ -1736,6 +2557,8 @@
 
             render();
         };
+
+        bindBiampInspector();
 
         $("deleteButton").onclick = () => {
             deleteSelectedButtons();
@@ -1777,7 +2600,10 @@
                     `[data-id="${b.id}"]`
                 );
 
-                if (el) el.textContent = b.label;
+                if (el) {
+                    if (isBiampElement(b)) render();
+                    else el.textContent = b.label;
+                }
 
                 markChanged();
             }
@@ -1785,22 +2611,13 @@
 
         $("buttonType").onchange = (e) => {
             const b = button();
-
-            if (b) {
-                b.type = e.target.value;
-
-                if (b.type === "route" && !Array.isArray(b.routes)) {
-                    b.routes = [{
-                        deviceId: b.deviceId || devices[0]?.Id || devices[0]?.id || "",
-                        input: b.input ?? 0,
-                        output: b.output ?? 0
-                    }];
-                }
-
-                updateTypeFields(b);
-                markChanged();
-                render();
+            if (!b) return;
+            changeElementType(b, e.target.value);
+            if (b.type === "route" && !Array.isArray(b.routes)) {
+                b.routes = [{ deviceId: b.deviceId || devices[0]?.Id || devices[0]?.id || "", input: b.input ?? 0, output: b.output ?? 0 }];
             }
+            markChanged();
+            render();
         };
 
         $("addMultiRoute").onclick = async () => {
@@ -2109,8 +2926,11 @@
 
         async function pollLoop() {
             await pollRouterRoutes();
-            setTimeout(pollLoop, 2000);
+            await pollBiampValues();
+            setTimeout(pollLoop, 100);
         }
+
+
 
         async function savePanels() {
             if (!autoSaveEnabled) return;

@@ -49,6 +49,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "SSH.NET": {
+              "target": "Package",
+              "version": "[2026.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
