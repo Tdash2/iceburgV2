@@ -30,3 +30,4 @@ Below is a list of currently supported devices:
 + Magewell Pro Convert for NDI® to SDI
 + Aqua Streams Software Playback
 + Black Maigc Hyperdeck
++ Biamp Tesira 
